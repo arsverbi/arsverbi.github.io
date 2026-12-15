@@ -8,45 +8,116 @@ layout: null
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Catálogo bibliográfico de Augusto La Fere | Ars Verbi Editora</title>
 <meta name="description" content="Consulte as fichas bibliográficas dos livros de Augusto La Fere, leia os PDFs da Ars Verbi ou acesse os exemplares no Internet Archive.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--gold:#deb677;--paper:#f2eadf;--line:#383432}
-*{box-sizing:border-box}
-body{margin:0 auto;padding:clamp(1.2rem,5vw,4.5rem) 5vw;max-width:66rem;background:#0e0e12;color:var(--paper);font:1.2rem/1.45 'EB Garamond',Georgia,serif}
-a{color:var(--gold);text-decoration:none;text-underline-offset:.22em}
-a:hover,a:focus-visible{color:white;text-decoration:underline}
-a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
-nav,.links,footer,h2 span{font: .93rem/1.5 system-ui,sans-serif}
-header,nav,li,.links,h2{display:flex;align-items:baseline;justify-content:space-between;gap:1rem}
-header,nav{flex-wrap:wrap}
-header{padding-bottom:1rem;border-bottom:1px solid var(--gold)}
-.brand{letter-spacing:.035em;font-size:1.38rem}
-h1{font-size:clamp(2.3rem,6vw,4.25rem);font-weight:400;line-height:1.1;margin:.8em 0 .2em;letter-spacing:-.025em}
-h2{margin:0 0 1.2rem;color:#cfc4b7;font-weight:400;font-size:1.28rem}
-h2 span{white-space:nowrap}
-ul{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
-li{padding:.85rem 0;border-bottom:1px solid var(--line)}
-.title{overflow-wrap:anywhere}
-.links{flex:none;gap:1.3rem}
-footer{margin:1.75rem 0;text-align:right}
-@media(max-width:44rem){
- header{align-items:center;gap:.35rem}li{flex-direction:column;gap:.35rem}
- nav,.links{gap:1.15rem;flex-wrap:wrap}
- h2{font-size:1.1rem;flex-wrap:wrap;gap:.3rem}
- .links a,nav a{padding:.3rem 0}
- .links{max-width:100%}
-}
 [hidden]{display:none!important}
-#reader{max-width:42rem;margin:1.5rem auto 0;overflow-wrap:anywhere;outline:none}
-#reader>a,.kind,.actions,details,dt{font: .94rem/1.55 system-ui,sans-serif}
-.kind{margin-top:2.3rem;text-transform:uppercase;letter-spacing:.14em;color:#cfc4b7;font-size:.78rem}
-#reader h1{font-size:clamp(2.1rem,5vw,3.5rem);margin:.28em 0 .35em;text-wrap:balance}
+:root {
+  --av-bg: #0b0b0f;
+  --av-surface: #121218;
+  --av-text: #D1CABD;
+  --av-text-dim: #9C978D;
+  --av-border: #262636;
+  --av-accent: #8D5F14;
+  --av-accent-hover: #754E11;
+  --av-ocre: #d6a354;
+}
+.av-generos-filtros {display:flex;align-items:center;gap:.4rem;flex-shrink:0;}
+.av-genero-filtro {display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:9px;box-sizing:border-box;border:0;background:transparent;color:var(--av-text-dim);cursor:pointer;transition:color .15s ease;}
+.av-genero-filtro svg {display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;}
+.av-genero-filtro[aria-pressed="true"] {color:var(--av-ocre);}
+.av-genero-filtro[aria-pressed="true"] svg {stroke-width:2.1;}
+@media (hover:hover) and (pointer:fine) {.av-genero-filtro[aria-pressed="false"]:hover {color:var(--av-ocre);}}
+.av-genero-filtro:focus-visible {outline:2px solid var(--av-ocre);outline-offset:2px;border-radius:3px;}
+.av-modo-exibicao {flex-shrink:0;}
+.av-modo-exibicao .av-icone-grade, .av-modo-exibicao[aria-pressed="true"] .av-icone-lista {display:none;}
+.av-modo-exibicao[aria-pressed="true"] .av-icone-grade {display:block;}
+:root{--gold:var(--av-ocre);--line:var(--av-border)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{color-scheme:dark;scroll-padding:86px 0 66px}
+body{margin:0;background:var(--av-bg);color:var(--av-text);font:1.2rem/1.6 'EB Garamond',Georgia,serif;padding:80px 0}
+a{color:var(--gold);text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+a:hover,summary:hover{text-decoration:underline;text-underline-offset:4px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:3px}
+svg{display:block;flex:none;width:1em;height:1em}
+header,footer{position:fixed;inset-inline:0;z-index:10}
+header{top:0;background:rgba(10,10,15,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+footer{bottom:0;background:var(--av-surface);border-top:1px solid var(--line);height:46px}
+.inner,main{width:calc(100% - 40px);max-width:780px;margin:auto}
+.inner,nav,.brand,.links,.topline,.tools,li,.cols{display:flex;align-items:center}
+.inner,.topline,li,.cols{justify-content:space-between}
+header .inner{min-height:68px;display:grid;grid-template-columns:1fr auto 1fr;gap:6px}header nav{justify-self:end}.brand{justify-self:start}
+footer .inner{height:100%}
+.brand,nav a,.links a,.map{color:var(--av-text-dim);transition:color .2s;display:inline-flex;justify-content:center;align-items:center}
+.brand{font-weight:700;font-size:calc(1.5rem - 2.5pt);gap:.22em;letter-spacing:.5px;white-space:nowrap}
+.route{flex:1;text-align:center;color:var(--gold);font-weight:700;font-variant:small-caps;letter-spacing:.5px;font-size:calc(1.5rem + 3.5pt);line-height:1.2}
+nav{gap:16px}
+nav a,.map{font-size:16px;padding:8px 5px}
+.brand:hover,nav a:hover,.links a:hover,.map:hover,a:focus-visible{color:var(--gold);text-decoration:none}
+.page{max-width:1100px;background:rgba(255,255,255,.01);margin:auto;min-height:80vh;padding:26px 0 48px}
+h1,h2{font-weight:700;color:var(--gold);letter-spacing:.5px}
+h1{font-size:1.75rem;line-height:1.15;margin:0}
+.topline{gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.tools{gap:14px}
+.av-generos-filtros{border-right:1px solid var(--line);padding-right:12px}
+.av-modo-exibicao[aria-pressed=true]{color:var(--av-text-dim)}
+.av-modo-exibicao[aria-pressed=true] svg{stroke-width:1.65}
+.av-modo-exibicao:hover{color:var(--gold)}
+.cols{color:var(--av-text-dim);font-size:1.05rem;border-bottom:1px solid var(--line);padding:0 0 6px}
+.cols span:last-child{width:118px;text-align:center}
+ul{margin:0;padding:0;list-style:none}
+li{padding:9px 0;gap:10px;border-bottom:1px solid rgba(156,151,141,.18)}
+.title{font-size:1.35rem;line-height:1.35;font-weight:500;overflow-wrap:anywhere}
+.links{flex:none;gap:8px}
+.links a{width:34px;height:34px;font-size:17px}
+.info{display:none}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+.grid li{align-items:start;flex-direction:column;border:1px solid rgba(141,95,20,.42);background:var(--av-surface);padding:1.15rem 1.3rem;border-radius:6px;gap:.55rem}
+.grid li:hover{border-color:var(--av-accent)}
+.grid .title{font-weight:700;color:var(--gold)}
+.grid .info{display:block;font-size:1.05rem;color:var(--av-text-dim);margin-bottom:auto}
+.grid .links{border-top:1px solid var(--line);width:100%;justify-content:space-between;padding-top:.5rem}
+.grid .links a{width:auto;gap:.35rem;font-size:1rem}
+.grid .links a:after{content:attr(title)}
+#up{position:fixed;right:16px;bottom:62px;background:#282827eb;color:var(--av-text-dim);width:36px;height:36px;border:1px solid #57534d;border-radius:50%;display:grid;place-items:center}
+#up:hover{color:var(--gold)}
+#reader{overflow-wrap:anywhere;outline:none}
+#reader>a,.kind,.actions,details,dt{font-size:1.08rem}
+.kind{margin-top:1.6rem;font-variant:small-caps;letter-spacing:.08em;color:var(--av-text-dim)}
+#reader h1{font-size:clamp(1.95rem,5vw,2.5rem);margin:.75em 0 .35em;text-wrap:balance}
+@media(max-width:760px){
+ .topline{gap:10px}.tools{gap:8px}.av-generos-filtros{gap:2px;padding-right:7px}
+ .av-genero-filtro{width:34px;height:34px;padding:6px}
+ .grid{gap:12px}.grid li{padding:1rem}
+ .grid .links a:after{display:none}.grid .links a{width:34px}
+}
+@media(max-width:575.98px){
+ body{padding-top:62px}.page{padding-top:18px}
+ header .inner{min-height:54px}.inner{width:100%;padding-inline:8px}
+ main{width:calc(100% - 32px)}
+ .brand{font-size:calc(1.1rem - 2.5pt);letter-spacing:0}.route{font-size:calc(1.1rem + 3.5pt)}
+ nav{gap:10px}nav a,.map{font-size:13px;padding:7px 4px}
+ footer nav{gap:16px}
+ .topline{flex-direction:column;align-items:stretch;margin-bottom:12px}
+ h1{font-size:1.55rem}.tools{justify-content:space-between;flex-direction:row-reverse}
+ .av-generos-filtros{border:0;padding:0;gap:3px}
+ .av-genero-filtro{width:32px;height:34px;padding:5px}
+ .grid{grid-template-columns:1fr}.grid .links a:after{display:block}.grid .links a{width:auto}
+ .title{font-size:1.25rem}.links{gap:4px}.links a{width:30px;font-size:16px}
+ .cols span:last-child{width:98px}.cols{font-size:.98rem}
+ li{gap:5px;padding:8px 0}
+}
+@media(max-width:360px){.grid .links a:after{display:none}.grid .links a{width:34px}}
 .subtitle{font-size:1.27rem;font-style:italic;margin-bottom:.55rem}
 .byline{font-size:1.15rem}
 .actions{display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;margin:1.45rem 0}
 .actions a{border-bottom:1px solid var(--gold);padding:.2rem 0}
 dl{display:grid;grid-template-columns:fit-content(35%) 1fr;align-items:baseline;gap:.3rem 1.25rem;padding:1.1rem 0;margin:1.5rem 0;border-block:1px solid var(--line)}
 dt{color:#bfb6aa}
-dd{margin:0;font-size:1.1rem}
+dd{margin:0;font-size:1.15rem}
 article p{line-height:1.65;margin:1em 0}
 article h2{display:block;color:var(--gold);margin:1.5rem 0 .25rem;font-size:1.35rem}
 article h2+p{margin-top:0}
@@ -57,16 +128,48 @@ details p{margin-bottom:0;color:#bfb6aa}
 </style>
 </head>
 <body>
-<header>
-<a class="brand" href="https://arsverbi.com.br/">Ars Verbi Editora</a>
+<header><div class="inner">
+<a class="brand" href="https://arsverbi.com.br/"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-vector-pen" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M10.646.646a.5.5 0 0 1 .708 0l4 4a.5.5 0 0 1 0 .708l-1.902 1.902-.829 3.313a1.5 1.5 0 0 1-1.024 1.073L1.254 14.746 4.358 4.4A1.5 1.5 0 0 1 5.43 3.377l3.313-.828L10.646.646zm-1.8 2.908-3.173.793a.5.5 0 0 0-.358.342l-2.57 8.565 8.567-2.57a.5.5 0 0 0 .34-.357l.794-3.174-3.6-3.6z"/>
+  <path fill-rule="evenodd" d="M2.832 13.228 8 9a1 1 0 1 0-1-1l-4.228 5.168-.026.086.086-.026z"/>
+</svg>Ars Verbi</a>
+<span class="route">Catálogo</span>
 <nav aria-label="Identificação bibliográfica">
-<a href="/catalog/autor.jsonld">Autor</a>
-<a href="/catalog/editora.jsonld">Editora</a>
-<a href="https://isni.org/isni/0000000530552890">ISNI</a>
-</nav>
-</header>
+<a href="/catalog/autor.jsonld" title="Autor" aria-label="Autor"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-person" viewBox="0 0 16 16">
+  <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4Zm-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10c-2.29 0-3.516.68-4.168 1.332-.678.678-.83 1.418-.832 1.664h10Z"/>
+</svg></a><a href="/catalog/editora.jsonld" title="Editora" aria-label="Editora"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-buildings" viewBox="0 0 16 16">
+  <path d="M14.763.075A.5.5 0 0 1 15 .5v15a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5V14h-1v1.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V10a.5.5 0 0 1 .342-.474L6 7.64V4.5a.5.5 0 0 1 .276-.447l8-4a.5.5 0 0 1 .487.022ZM6 8.694 1 10.36V15h5V8.694ZM7 15h2v-1.5a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5V15h2V1.309l-7 3.5V15Z"/>
+  <path d="M2 11h1v1H2v-1Zm2 0h1v1H4v-1Zm-2 2h1v1H2v-1Zm2 0h1v1H4v-1Zm4-4h1v1H8V9Zm2 0h1v1h-1V9Zm-2 2h1v1H8v-1Zm2 0h1v1h-1v-1Zm2-2h1v1h-1V9Zm0 2h1v1h-1v-1ZM8 7h1v1H8V7Zm2 0h1v1h-1V7Zm2 0h1v1h-1V7ZM8 5h1v1H8V5Zm2 0h1v1h-1V5Zm2 0h1v1h-1V5Zm0-2h1v1h-1V3Z"/>
+</svg></a><a href="https://isni.org/isni/0000000530552890" title="ISNI" aria-label="ISNI"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-person-badge" viewBox="0 0 16 16">
+  <path d="M6.5 2a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1h-3zM11 8a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/>
+  <path d="M4.5 0A2.5 2.5 0 0 0 2 2.5V14a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2.5A2.5 2.5 0 0 0 11.5 0h-7zM3 2.5A1.5 1.5 0 0 1 4.5 1h7A1.5 1.5 0 0 1 13 2.5v10.795a4.2 4.2 0 0 0-.776-.492C11.392 12.387 10.063 12 8 12s-3.392.387-4.224.803a4.2 4.2 0 0 0-.776.492V2.5z"/>
+</svg></a>
+</nav></div></header>
+<div class="page">
 <main>
-<h1>Augusto La Fere</h1>
+<div class="topline"><h1>Augusto La Fere</h1>
+<div class="tools" hidden>
+<nav class="av-generos-filtros ms-auto" aria-label="Filtrar acervo por gênero literário">
+<button type="button" class="av-genero-filtro" data-filtro="poesia" aria-pressed="false" aria-label="Filtrar por Poesia" title="Filtrar por Poesia">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 10h10M4 15h16M4 20h7"/></svg>
+      </button>
+<button type="button" class="av-genero-filtro" data-filtro="prosa" aria-pressed="false" aria-label="Filtrar por Prosa" title="Filtrar por Prosa">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5c-2.7-1.8-6-2.2-9-1.3v13.5c3-.9 6.3-.5 9 1.3 2.7-1.8 6-2.2 9-1.3V5.2c-3-.9-6.3-.5-9 1.3Z"/><path d="M12 6.5V20M5.5 9h4M5.5 12h4M14.5 9h4M14.5 12h4"/></svg>
+      </button>
+<button type="button" class="av-genero-filtro" data-filtro="ensaio" aria-pressed="false" aria-label="Filtrar por Ensaio" title="Filtrar por Ensaio">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8M13 3l5 5h-5V3ZM7 11h7M7 15h4"/><path d="m14 19 5.8-5.8a1.4 1.4 0 0 1 2 2L16 21l-3 .7Z"/></svg>
+      </button>
+<button type="button" class="av-genero-filtro" data-filtro="drama" aria-pressed="false" aria-label="Filtrar por Drama" title="Filtrar por Drama">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4.5c2.8-.9 5.7-.9 8.5 0v7.2c0 3.2-1.8 5.1-4.3 6.3C4.6 16.8 3 14.9 3 11.7Z"/><path d="M12.5 6c2.8-.9 5.7-.9 8.5 0v7.2c0 3.2-1.8 5.1-4.3 6.3-1.3-.6-2.4-1.4-3.1-2.5"/><path d="M5.4 8.5h.1M9 8.5h.1M5.5 13c1 .8 2.3.8 3.3 0M15.1 10h.1M18.6 10h.1M15 15.1c1-.8 2.3-.8 3.3 0"/></svg>
+      </button>
+<button type="button" class="av-genero-filtro" data-filtro="tratado filosofico" aria-pressed="false" aria-label="Filtrar por Tratado Filosófico" title="Filtrar por Tratado Filosófico">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 9 9-6 9 6H3ZM4 21h16M3 18h18M6 9v9M10 9v9M14 9v9M18 9v9"/></svg>
+      </button>
+      <button type="button" class="av-genero-filtro" data-filtro="musica" aria-pressed="false" aria-label="Filtrar por Música" title="Filtrar por Música"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17V5l12-2v12M9 9l12-2"/><ellipse cx="5.5" cy="17.5" rx="3.5" ry="2.7"/><ellipse cx="17.5" cy="15.5" rx="3.5" ry="2.7"/></svg></button></nav><button type="button" id="av-modo-exibicao" class="av-genero-filtro av-modo-exibicao" aria-pressed="true" aria-controls="av-catalogo" aria-label="Exibir em grade" title="Exibir em grade">
+        <svg class="av-icone-lista" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5h12M9 12h12M9 19h12"/><rect x="3" y="3" width="3" height="4"/><rect x="3" y="10" width="3" height="4"/><rect x="3" y="17" width="3" height="4"/></svg>
+        <svg class="av-icone-grade" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      </button>
+      </div></div>
 {% assign files = site.static_files | sort: 'basename' %}
 {% assign total = 0 %}
 {% capture rows %}
@@ -83,25 +186,112 @@ details p{margin-bottom:0;color:#bfb6aa}
 {% assign pdf = pdf_parts[1] %}
 {% assign archive = archive_parts[1] %}
 {% assign total = total | plus: 1 %}
-<li>
+{% assign genres = record | split: '"genre"' | last | split: '"' %}
+{% assign years = record | split: '"datePublished"' | last | split: '"' %}
+<li data-genre="{{ genres[1] | escape }}">
 <span class="title">{{ title | escape }}</span>
+<span class="info">{{ genres[1] | escape }} · {{ years[1] | escape }}</span>
 <span class="links">
-<a href="{{ item.path | escape }}" aria-label="Ficha bibliográfica de {{ title | escape }}">Ficha</a>
-{% if pdf contains 'https://arsverbi.com.br/assets/books/' %}<a data-reading href="https://arsverbi.com.br/app/registro.php?acao=LEITURA&amp;file={{ pdf | remove_first: 'https://arsverbi.com.br/' | url_encode | replace: '+', '%20' }}" aria-label="PDF de {{ title | escape }}">PDF</a>{% endif %}
-{% if archive contains 'https://archive.org/details/' %}<a href="{{ archive | escape }}" aria-label="Internet Archive, {{ title | escape }}">Internet Archive</a>{% endif %}
+<a href="{{ item.path | escape }}" aria-label="Ficha bibliográfica de {{ title | escape }}" title="Ficha"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-file-earmark-text" viewBox="0 0 16 16">
+  <path d="M5.5 7a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1h-5zM5 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5zm0 2a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5z"/>
+  <path d="M9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.5L9.5 0zm0 1v2A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h5.5z"/>
+</svg></a>
+{% if pdf contains 'https://arsverbi.com.br/assets/books/' %}<a data-reading href="https://arsverbi.com.br/app/registro.php?acao=LEITURA&amp;file={{ pdf | remove_first: 'https://arsverbi.com.br/' | url_encode | replace: '+', '%20' }}" aria-label="PDF de {{ title | escape }}" title="PDF"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-book" viewBox="0 0 16 16">
+  <path d="M1 2.828c.885-.37 2.154-.769 3.388-.893 1.33-.134 2.458.063 3.112.752v9.746c-.935-.53-2.12-.603-3.213-.493-1.18.12-2.37.461-3.287.811V2.828zm7.5-.141c.654-.689 1.782-.886 3.112-.752 1.234.124 2.503.523 3.388.893v9.923c-.918-.35-2.107-.692-3.287-.81-1.094-.111-2.278-.039-3.213.492V2.687zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783z"/>
+</svg></a>{% endif %}
+{% if archive contains 'https://archive.org/details/' %}<a href="{{ archive | escape }}" aria-label="Internet Archive, {{ title | escape }}" title="Internet Archive"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-archive" viewBox="0 0 16 16">
+  <path d="M0 2a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1v7.5a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 1 12.5V5a1 1 0 0 1-1-1V2zm2 3v7.5A1.5 1.5 0 0 0 3.5 14h9a1.5 1.5 0 0 0 1.5-1.5V5H2zm13-3H1v2h14V2zM5 7.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5z"/>
+</svg></a>{% endif %}
 </span>
 </li>
 {% endunless %}
 {% endif %}
 {% endfor %}
 {% endcapture %}
-<h2>Catálogo bibliográfico <span>{{ total }} {% if total == 1 %}obra{% else %}obras{% endif %}</span></h2>
-<ul>{{ rows }}</ul>
+<div class="cols"><span><span id="count" aria-live="polite">{{ total }} {% if total == 1 %}obra{% else %}obras{% endif %}</span></span><span>Ações</span></div>
+
+<ul id="av-catalogo">{{ rows }}</ul>
 </main>
 <main id="reader" hidden tabindex="-1"></main>
+</div>
+<button id="up" type="button" title="Voltar ao topo" aria-label="Voltar ao topo" hidden><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-up" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5z"/>
+</svg></button>
+<footer><div class="inner"><nav aria-label="Redes e repositórios">
+      <a href="https://creativecommons.org/" target="_blank" rel="noopener noreferrer"
+         title="Creative Commons" aria-label="Creative Commons">
+        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cc-square" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M15 2a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V2ZM0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V2Zm5.408 3.89c-.83 0-1.318.64-1.318 1.753v.742c0 1.108.479 1.727 1.318 1.727.69 0 1.138-.435 1.187-1.05h1.147v.114c-.058 1.147-1.029 1.938-2.343 1.938-1.612 0-2.518-1.028-2.518-2.729v-.747c0-1.7.914-2.75 2.518-2.75 1.319 0 2.29.812 2.343 1.999v.11H6.595c-.049-.638-.506-1.108-1.187-1.108Zm5.404 0c-.831 0-1.319.64-1.319 1.753v.742c0 1.108.48 1.727 1.319 1.727.69 0 1.138-.435 1.186-1.05h1.147v.114c-.057 1.147-1.028 1.938-2.342 1.938-1.613 0-2.518-1.028-2.518-2.729v-.747c0-1.7.914-2.75 2.518-2.75 1.318 0 2.29.812 2.342 1.999v.11h-1.147c-.048-.638-.505-1.108-1.186-1.108Z"/>
+  <path fill-rule="evenodd" d="M15 2a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V2ZM0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V2Zm5.408 3.89c-.83 0-1.318.64-1.318 1.753v.742c0 1.108.479 1.727 1.318 1.727.69 0 1.138-.435 1.187-1.05h1.147v.114c-.058 1.147-1.029 1.938-2.343 1.938-1.612 0-2.518-1.028-2.518-2.729v-.747c0-1.7.914-2.75 2.518-2.75 1.319 0 2.29.812 2.343 1.999v.11H6.595c-.049-.638-.506-1.108-1.187-1.108Zm5.404 0c-.831 0-1.319.64-1.319 1.753v.742c0 1.108.48 1.727 1.319 1.727.69 0 1.138-.435 1.186-1.05h1.147v.114c-.057 1.147-1.028 1.938-2.342 1.938-1.613 0-2.518-1.028-2.518-2.729v-.747c0-1.7.914-2.75 2.518-2.75 1.318 0 2.29.812 2.342 1.999v.11h-1.147c-.048-.638-.505-1.108-1.186-1.108Z"/>
+</svg>
+      </a>
+      <a href="https://instagram.com/augustolafere" target="_blank" rel="noopener noreferrer"
+         title="Instagram" aria-label="Instagram">
+        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+  <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/>
+</svg>
+      </a>
+      <a href="https://medium.com/@augustolafere" target="_blank" rel="noopener noreferrer"
+         title="Medium" aria-label="Medium">
+        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-medium" viewBox="0 0 16 16">
+  <path d="M9.025 8c0 2.485-2.02 4.5-4.513 4.5A4.506 4.506 0 0 1 0 8c0-2.486 2.02-4.5 4.512-4.5A4.506 4.506 0 0 1 9.025 8zm4.95 0c0 2.34-1.01 4.236-2.256 4.236-1.246 0-2.256-1.897-2.256-4.236 0-2.34 1.01-4.236 2.256-4.236 1.246 0 2.256 1.897 2.256 4.236zM16 8c0 2.096-.355 3.795-.794 3.795-.438 0-.793-1.7-.793-3.795 0-2.096.355-3.795.794-3.795.438 0 .793 1.699.793 3.795z"/>
+</svg>
+      </a>
+      <a href="https://archive.org/details/@augustolafere" target="_blank" rel="noopener noreferrer"
+         title="Internet Archive" aria-label="Internet Archive">
+        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-archive" viewBox="0 0 16 16">
+  <path d="M0 2a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1v7.5a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 1 12.5V5a1 1 0 0 1-1-1V2zm2 3v7.5A1.5 1.5 0 0 0 3.5 14h9a1.5 1.5 0 0 0 1.5-1.5V5H2zm13-3H1v2h14V2zM5 7.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5z"/>
+</svg>
+      </a>
+      <a href="https://github.com/arsverbi/arsverbi.github.io" target="_blank" rel="noopener noreferrer"
+         title="GitHub" aria-label="Repositório do catálogo no GitHub">
+        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-github" viewBox="0 0 16 16">
+  <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+</svg>
+      </a>
+      <a href="https://soundcloud.com/augusto-la-fere" target="_blank" rel="noopener noreferrer"
+         title="SoundCloud" aria-label="SoundCloud">
+        <svg aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
+             fill="currentColor" focusable="false" style="display:block">
+          <path d="M1.175 12.225c-.051 0-.094.046-.101.1l-.233 2.154.233 2.105c.007.058.05.098.101.098.05 0 .09-.04.099-.098l.255-2.105-.27-2.154c0-.057-.045-.1-.09-.1m-.899.828c-.06 0-.091.037-.104.094L0 14.479l.165 1.308c0 .055.045.094.09.094s.089-.045.104-.104l.21-1.319-.21-1.334c0-.061-.044-.09-.09-.09m1.83-1.229c-.061 0-.12.045-.12.104l-.21 2.563.225 2.458c0 .06.045.12.119.12.061 0 .105-.061.121-.12l.254-2.474-.254-2.548c-.016-.06-.061-.12-.121-.12m.945-.089c-.075 0-.135.06-.15.135l-.193 2.64.21 2.544c.016.077.075.138.149.138.075 0 .135-.061.15-.15l.24-2.532-.24-2.623c0-.075-.06-.135-.135-.135l-.031-.017zm1.155.36c-.005-.09-.075-.149-.159-.149-.09 0-.158.06-.164.149l-.217 2.43.2 2.563c0 .09.075.157.159.157.074 0 .148-.068.148-.158l.227-2.563-.227-2.444.033.015zm.809-1.709c-.101 0-.18.09-.18.181l-.21 3.957.187 2.563c0 .09.08.164.18.164.094 0 .174-.09.18-.18l.209-2.563-.209-3.972c-.008-.104-.088-.18-.18-.18m.959-.914c-.105 0-.195.09-.203.194l-.18 4.872.165 2.548c0 .12.09.209.195.209.104 0 .194-.089.21-.209l.193-2.548-.192-4.856c-.016-.12-.105-.21-.21-.21m.989-.449c-.121 0-.211.089-.225.209l-.165 5.275.165 2.52c.014.119.104.225.225.225.119 0 .225-.105.225-.225l.195-2.52-.196-5.275c0-.12-.105-.225-.225-.225m1.245.045c0-.135-.105-.24-.24-.24-.119 0-.24.105-.24.24l-.149 5.441.149 2.503c.016.135.121.24.256.24s.24-.105.24-.24l.164-2.503-.164-5.456-.016.015zm.749-.134c-.135 0-.255.119-.255.254l-.15 5.322.15 2.473c0 .15.12.255.255.255s.255-.12.255-.27l.15-2.474-.165-5.307c0-.148-.12-.27-.271-.27m1.005.166c-.164 0-.284.135-.284.285l-.103 5.143.135 2.474c0 .149.119.277.284.277.149 0 .271-.12.284-.285l.121-2.443-.135-5.112c-.012-.164-.135-.285-.285-.285m1.184-.945c-.045-.029-.105-.044-.165-.044s-.119.015-.165.044c-.09.054-.149.15-.149.255v.061l-.104 6.048.115 2.449v.008c.008.06.03.135.074.18.058.061.142.104.234.104.08 0 .158-.044.209-.09.058-.06.091-.135.091-.225l.015-.24.117-2.203-.135-6.086c0-.104-.061-.193-.135-.239l-.002-.022zm1.006-.547c-.045-.045-.09-.061-.15-.061-.074 0-.149.016-.209.061-.075.061-.119.15-.119.24v.029l-.137 6.609.076 1.215.061 1.185c0 .164.148.314.328.314.181 0 .33-.15.33-.329l.15-2.414-.15-6.637c0-.12-.074-.221-.165-.277m8.934 3.777c-.405 0-.795.086-1.139.232-.24-2.654-2.46-4.736-5.188-4.736-.659 0-1.305.135-1.889.359-.225.09-.27.18-.285.359v9.368c.016.18.15.33.33.345h8.185C22.681 17.218 24 15.914 24 14.28s-1.319-2.952-2.938-2.952"/>
+        </svg>
+      </a>
+    </nav>
+<a class="map" href="/sitemap.xml" title="Mapa do site" aria-label="Mapa do site"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-diagram-3" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M6 3.5A1.5 1.5 0 0 1 7.5 2h1A1.5 1.5 0 0 1 10 3.5v1A1.5 1.5 0 0 1 8.5 6v1H14a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-1 0V8h-5v.5a.5.5 0 0 1-1 0V8h-5v.5a.5.5 0 0 1-1 0v-1A.5.5 0 0 1 2 7h5.5V6A1.5 1.5 0 0 1 6 4.5v-1zM8.5 5a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1zM0 11.5A1.5 1.5 0 0 1 1.5 10h1A1.5 1.5 0 0 1 4 11.5v1A1.5 1.5 0 0 1 2.5 14h-1A1.5 1.5 0 0 1 0 12.5v-1zm1.5-.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5h-1zm4.5.5A1.5 1.5 0 0 1 7.5 10h1a1.5 1.5 0 0 1 1.5 1.5v1A1.5 1.5 0 0 1 8.5 14h-1A1.5 1.5 0 0 1 6 12.5v-1zm1.5-.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5h-1zm4.5.5a1.5 1.5 0 0 1 1.5-1.5h1a1.5 1.5 0 0 1 1.5 1.5v1a1.5 1.5 0 0 1-1.5 1.5h-1a1.5 1.5 0 0 1-1.5-1.5v-1zm1.5-.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5h-1z"/>
+</svg></a></div></footer>
 <script>
 (() => {
  const list=document.querySelector('main'), reader=document.querySelector('#reader');
+ const catalog=document.querySelector('#av-catalogo'),mode=document.querySelector('#av-modo-exibicao');
+ const filters=[...document.querySelectorAll('[data-filtro]')], items=[...catalog.children];
+ const normal=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+ const update=()=>{
+   const active=filters.filter(f=>f.getAttribute('aria-pressed')==='true');
+   for(const row of items){
+     const genre=normal(row.dataset.genre);
+     row.hidden=active.length>0 && active.length<filters.length && !active.some(f=>f.dataset.filtro.startsWith(genre)&&genre);
+   }
+   const count=items.filter(row=>!row.hidden).length;
+   document.querySelector('#count').textContent=count+(count===1?' obra':' obras');
+ };
+ filters.forEach(f=>f.onclick=()=>{
+   f.setAttribute('aria-pressed',String(f.getAttribute('aria-pressed')!=='true'));
+   update();
+ });
+ mode.onclick=()=>{
+   const grid=catalog.classList.toggle('grid');
+   mode.setAttribute('aria-pressed',String(!grid));
+   mode.title=grid?'Exibir em lista':'Exibir em grade';
+   mode.setAttribute('aria-label',mode.title);
+   document.querySelector('.cols').hidden=grid;
+ };
+ document.querySelector('.tools').hidden=false;
+ const up=document.querySelector('#up');
+ const scrollState=()=>{up.hidden=scrollY<400};
+ addEventListener('scroll',scrollState,{passive:true});
+ up.onclick=()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+ scrollState();
  const initial=document.title, records=new Map();
  const make=(tag,text='')=>{const el=document.createElement(tag);el.textContent=text;return el};
  const link=(text,url)=>{
@@ -133,7 +323,8 @@ details p{margin-bottom:0;color:#bfb6aa}
    };
    const label=make('div',book?'Ficha bibliográfica':author?'Autor':'Editora');
    label.className='kind';
-   article.append(label,make('h1',data.name));
+   if(!book)article.append(label);
+   article.append(make('h1',data.name));
    if(book){
      const line=make('div');line.className='byline';
      line.append(link(data.author.name,'#ficha/autor'));
@@ -222,6 +413,7 @@ details p{margin-bottom:0;color:#bfb6aa}
    const navLinks=document.querySelectorAll('header nav a');
    const brand=document.querySelector('.brand');
    brand.href='https://arsverbi.com.br/';
+   document.querySelector('.route').textContent=rec?'Ficha':'Catálogo';
    for(const a of navLinks)a.hidden=false;
    if(!rec){
      reader.hidden=true;list.hidden=false;document.title=initial;
@@ -258,6 +450,28 @@ details p{margin-bottom:0;color:#bfb6aa}
  route();
 })();
 </script>
-<footer><a href="/sitemap.xml">Mapa do site</a></footer>
+<!-- Bootstrap Icons
+The MIT License (MIT)
+
+Copyright (c) 2019-2023 The Bootstrap Authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+-->
 </body>
 </html>
