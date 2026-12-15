@@ -1,0 +1,134 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/portas-e-janelas.jsonld",
+  "name": "Portas e Janelas",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875015",
+  "datePublished": "2025",
+  "numberOfPages": 69,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Música",
+  "description": "Portas e Janelas, de Augusto La Fere, é uma edição digital de repertório musical publicada pela Ars Verbi em 2025, com copyright de 2019. Reúne as letras de quarenta canções organizadas em quatro álbuns de dez faixas, distribuídas em lados A e B, acompanhadas de apresentações, indicações temáticas e textos de contracapa. O conjunto acompanha diferentes etapas da vida afetiva de uma protagonista feminina, articulando autonomia, encontros, convivência familiar, separação e reconstrução pessoal.\n\nBoa Moça aborda o controle exercido nas relações amorosas e o processo de afirmação da própria liberdade. Segundo Risco apresenta a aproximação de um novo vínculo, atravessada por cautela, desejo e preservação da independência. Quando a Luz Apaga desloca o ciclo para o desgaste conjugal, a experiência dos filhos diante dos conflitos domésticos e as consequências da ruptura. Sol na Varanda acompanha a retomada da vida cotidiana, do convívio social e da possibilidade de amar com autonomia. Ao longo dos quatro LPs, portas, janelas, chaves, mesas, copos e corredores reaparecem como objetos concretos e imagens recorrentes, adquirindo sentidos distintos conforme as experiências narradas.\n\nAs letras utilizam dicção coloquial, humor, ironia, refrões, repetições e estruturas próprias da canção popular. A edição preserva particularidades de oralidade, sintaxe e vocabulário ligadas ao ritmo e à interpretação vocal. O prólogo e o epílogo situam a reunião das composições como registro complementar ao repertório fonográfico já disponível em acervo. A organização por discos, lados e faixas permite consultar individualmente cada letra e reconhecer a continuidade temática do ciclo musical.",
+  "keywords": [
+    "música",
+    "canção",
+    "letra",
+    "repertório",
+    "álbum",
+    "voz",
+    "oralidade",
+    "refrão",
+    "ritmo",
+    "melodia",
+    "mulher",
+    "autonomia",
+    "liberdade",
+    "amor",
+    "afeto",
+    "controle",
+    "relacionamento",
+    "ruptura",
+    "separação",
+    "família",
+    "filhos",
+    "infância",
+    "convivência",
+    "cuidado",
+    "recomeço",
+    "cotidiano",
+    "memória",
+    "casa",
+    "porta",
+    "janela"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Amor"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/10.-portas-e-janelas-compressed_202610",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/10.Portas_e_Janelas.pdf",
+    "sha256": "e01edfb17dffb9bc2043092a23f4abde4e3528f5d3cb21c5d9d32ef6fb907220"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/entre-dos-tangos.jsonld",
+  "name": "Entre Dos Tangos",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "es-AR",
+  "isbn": "9786598875299",
+  "datePublished": "2026",
+  "numberOfPages": 139,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Prosa",
+  "description": "Entre Dos Tangos, de Augusto La Fere, es una obra de prosa poética ambientada en Buenos Aires durante una madrugada de lluvia. Aldana llega a una clínica llevando en el cuerpo la fatiga de la ciudad y una vida en gestación. Mientras espera entre formularios, análisis, pasillos y luces blancas, la narración sigue el modo en que una experiencia íntima queda sometida al lenguaje administrativo de los nombres, las cifras y las decisiones médicas. La ciudad participa de esa experiencia a través de sus cafés, taxis, veredas mojadas, persianas, iglesias, teléfonos y voces nocturnas. La respiración de Aldana vincula el espacio urbano, su propio cuerpo y el cuerpo que lleva dentro. A lo largo de dieciséis capítulos y dos secciones intermedias, 6bis y 12bis, reaparecen la lana húmeda del abrigo, la tinta de una firma, el vidrio, la cera, el humo y la persistencia de una canción de cuna. Esos objetos y gestos componen una red de correspondencias materiales entre el cuidado, la vulnerabilidad, el deseo de abrigo y la pérdida. El avance por la sala de espera y el pasillo conduce hacia una intervención clínica que altera irreversiblemente la relación de Aldana con su embarazo. Después, la mañana devuelve a Buenos Aires sus movimientos habituales, aunque la narración registra la huella de una ausencia que permanece sin testigos. Enmarcado por los tangos Mi Buenos Aires querido y El día que me quieras, el libro relaciona música, cuerpo y memoria urbana mediante una sintaxis reiterativa, imágenes sensoriales y un ritmo de respiración entrecortada.",
+  "keywords": [
+    "prosa",
+    "poética",
+    "Buenos",
+    "Aires",
+    "Aldana",
+    "embarazo",
+    "clínica",
+    "hospital",
+    "madrugada",
+    "lluvia",
+    "tango",
+    "ciudad",
+    "cuerpo",
+    "respiración",
+    "espera",
+    "pérdida",
+    "ausencia",
+    "memoria",
+    "nombre",
+    "identidad",
+    "maternidad",
+    "intimidad",
+    "vulnerabilidad",
+    "cuidado",
+    "silencio",
+    "blancura",
+    "abrigo",
+    "lenguaje",
+    "gesto",
+    "duelo"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Amor"
+    },
+    {
+      "@type": "Thing",
+      "name": "Desejo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Luto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    }
+  ],
+  "sameAs": "https://archive.org/details/38.-entre-dos-tangos-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/38.Entre_Dos_Tangos.pdf",
+    "sha256": "07dfc5ff43f3772e24e11198de74f299c9cf524459efd57380d27241ee9a75d3"
+  }
+}

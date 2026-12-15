@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/otra-voz.jsonld",
+  "name": "Otra Voz",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "es-AR",
+  "isbn": "9786598875374",
+  "datePublished": "2026",
+  "numberOfPages": 68,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "Otra Voz, de Augusto La Fere, reúne cuarenta y ocho poemas numerados en romanos, articulados por un interludio central que amplía las relaciones entre materia, percepción y memoria. La obra explora las huellas que permanecen en los cuerpos, los objetos y los paisajes después de que los gestos, las personas o los acontecimientos se retiran. En los primeros veinticuatro poemas, escenas de interiores domésticos y espacios urbanos presentan una silla que conserva la forma del peso ausente, una fotografía cuyos rostros se borran, lámparas, humo, archivos, relojes y animales que alteran las costumbres de quienes los observan. Las imágenes se organizan alrededor de retrasos, repeticiones y desplazamientos mínimos: la mirada llega después del movimiento, el cuerpo conserva la hora de una sirena extinguida y el objeto sostiene una memoria que excede su función. El interludio concentra esta poética en una habitación atravesada por un vaso, una silla, un mapa y una cuerda, donde el contacto de una mano modifica la relación entre las cosas y abre la posibilidad de otra voz. En la segunda secuencia, campanas, ríos, estrellas, mareas, animales, murallas, bibliotecas y fronteras extienden la investigación hacia el tiempo colectivo, la historia y los procesos naturales. Cada poema convierte una observación concreta en una relación entre presencia y persistencia, mediante versos de extensión variable, silencios y cierres de gran precisión. La composición concluye con el registro de un farero que reduce años de observación marítima a la constatación de una luz visible, reuniendo atención, permanencia y escucha en un gesto final.",
+  "keywords": [
+    "poesía",
+    "voz",
+    "silencio",
+    "materia",
+    "memoria",
+    "ausencia",
+    "presencia",
+    "persistencia",
+    "huella",
+    "objeto",
+    "cuerpo",
+    "gesto",
+    "silla",
+    "vaso",
+    "mapa",
+    "cuerda",
+    "piedra",
+    "luz",
+    "sombra",
+    "tiempo",
+    "río",
+    "campana",
+    "ciudad",
+    "naturaleza",
+    "archivo",
+    "paisaje",
+    "repetición",
+    "umbral",
+    "escucha",
+    "interludio"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ontologia"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Elipse"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    }
+  ],
+  "sameAs": "https://archive.org/details/42.-otra-voz-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/42.Otra_Voz.pdf",
+    "sha256": "16595cbc79091f483f17cbe647d7a95b5efc8baab1cfae04e26656ba6961d312"
+  }
+}

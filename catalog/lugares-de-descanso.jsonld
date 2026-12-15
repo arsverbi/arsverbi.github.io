@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/lugares-de-descanso.jsonld",
+  "name": "Lugares de Descanso",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875091",
+  "datePublished": "2025",
+  "numberOfPages": 151,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Prosa",
+  "description": "Lugares de Descanso, de Augusto La Fere, reúne vinte contos sobre a permanência do amor nos gestos cotidianos, nas relações familiares, na amizade e nas práticas de cuidado. Publicada em 2025, a coletânea apresenta narrativas predominantemente organizadas em três atos, acompanhadas de prefácio e posfácio. O descanso surge como experiência de acolhimento e convivência, construída pelo trabalho discreto de quem sustenta a vida alheia. Em A Casa do Banquinho, sobras de madeira se transformam em bancos comunitários; em O Peso das Chaves, a rotina de dois trabalhadores de um hospital produz um vínculo de confiança. O Terço Desfeito acompanha a recomposição da relação entre irmãs, enquanto O Vaso de Barro associa a memória dos nomes ao jardim de uma comunidade religiosa. A Sopa da Terça-feira e O Lençol de Ferro situam a continuidade do afeto nas tarefas preservadas após a perda. Outros contos abordam a aprendizagem entre pai e filha, os cuidados partilhados na velhice, a amizade entre vizinhas, o companheirismo entre irmãos e o reconhecimento entre desconhecidos. A circulação do pão, a terceira xícara, o fio recolhido do chão, o lampião aceso e a imagem religiosa restaurada apresentam formas de atenção que se expressam pela materialidade dos objetos. A cama de campanha, a colcha, o riso da cozinha e uma partida coletiva de futebol ampliam o horizonte do livro para a fé, a solidariedade e a vida comunitária. Com linguagem contida e atenção à repetição, os contos examinam como pequenos atos de generosidade atravessam o tempo, acolhem a ausência e criam lugares onde outras pessoas podem permanecer.",
+  "keywords": [
+    "amor",
+    "cuidado",
+    "descanso",
+    "acolhimento",
+    "convivência",
+    "solidariedade",
+    "amizade",
+    "família",
+    "vizinhança",
+    "comunidade",
+    "ternura",
+    "fidelidade",
+    "fé",
+    "oração",
+    "memória",
+    "permanência",
+    "ausência",
+    "rotina",
+    "gesto",
+    "silêncio",
+    "partilha",
+    "generosidade",
+    "velhice",
+    "infância",
+    "luto",
+    "aprendizagem",
+    "trabalho",
+    "casa",
+    "objeto",
+    "reconciliação"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Amor"
+    },
+    {
+      "@type": "Thing",
+      "name": "Desejo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Luto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Solidão"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/21.-lugares-de-descanso-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/21.Lugares_de_Descanso.pdf",
+    "sha256": "f98e076c16d3015350c0184098222b053d4be42e3ce74b787fe8caa13f96a3a8"
+  }
+}

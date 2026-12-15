@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/o-livro-dos-restos.jsonld",
+  "name": "O Livro dos Restos",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875176",
+  "datePublished": "2025",
+  "numberOfPages": 126,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "O Livro dos Restos reúne 68 poemas distribuídos em sete partes, acompanhados de prólogo, epílogo e do apêndice filosófico A Ontologia dos Restos. A obra propõe uma investigação poética da matéria que persiste após a cessação do gesto, do impacto ou da luz, desenvolvendo a ideia de que o resto constitui uma condição originária da existência. Em Primeira Matéria, os poemas acompanham a formação de traços, películas e espessuras; em Superfícies Incompletas, exploram fendas, desníveis e estruturas parciais. Suspensões observa intervalos, vibrações e movimentos retidos; Refluxos acompanha o retorno fraco das forças herdadas. Memórias Incompletas trata a memória como inscrição material, enquanto Luminosidades Fracas investiga a claridade residual, a fosforescência e a persistência do brilho. Últimos Restos conduz esses processos à noção de duração aberta. Apartes, fragmentos e interstícios articulam os sete movimentos, aprofundando relações entre forma, superfície, tempo e permanência. O apêndice A Ontologia dos Restos apresenta os cinco pilares da proposta conceitual: primariedade dos restos, incompletude constitutiva, duração expandida, retorno fraco e memória material. Desenvolve ainda diálogos com tradições filosóficas, implicações fenomenológicas, éticas e ecológicas, metodologia de observação e um vocabulário fundamental. A construção verbal privilegia versos breves, repetição controlada e imagens de baixa intensidade, compondo uma poética de camadas, vestígios e continuidade.",
+  "keywords": [
+    "restos",
+    "poesia",
+    "ontologia",
+    "matéria",
+    "permanência",
+    "vestígios",
+    "memória",
+    "duração",
+    "superfícies",
+    "camadas",
+    "espessura",
+    "incompletude",
+    "suspensão",
+    "refluxo",
+    "retorno",
+    "vibração",
+    "energia",
+    "luz",
+    "claridade",
+    "fosforescência",
+    "resíduo",
+    "traço",
+    "gesto",
+    "tempo",
+    "presença",
+    "fenomenologia",
+    "condensação",
+    "fragmentos",
+    "intervalo",
+    "persistência"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ontologia"
+    },
+    {
+      "@type": "Thing",
+      "name": "Metafísica"
+    },
+    {
+      "@type": "Thing",
+      "name": "Conhecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/27.-o-livro-dos-restos-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/27.O_Livro_dos_Restos.pdf",
+    "sha256": "055026250f78123edd976d81a0c12c046a90d65423d5f1874165c3570eb3635d"
+  }
+}

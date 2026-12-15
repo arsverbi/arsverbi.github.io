@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/el-libro-de-las-voces-calladas.jsonld",
+  "name": "El Libro de las Voces Calladas",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "es-AR",
+  "isbn": "9786598875169",
+  "datePublished": "2026",
+  "numberOfPages": 95,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "El Libro de las Voces Calladas reúne ochenta poemas, un prólogo y un epílogo en una secuencia que explora la aparición de voces silenciosas en la materia, el cuerpo y el espacio doméstico. La escritura comienza con señales mínimas: golpes que llegan desde otra habitación, líneas de luz sobre el vidrio, vibraciones en la madera y huellas que persisten en la cal de los muros. Gradualmente, esas manifestaciones alteran la percepción del tiempo y de las distancias: los ecos preceden a los pasos, las sombras se adelantan a los cuerpos y distintas horas parecen superponerse. El Error adquiere una función decisiva como fuerza que desplaza las formas y permite la emergencia de otras presencias. En la zona central, la Luz, la Sombra, el Aire, la Piel y el Error se manifiestan como cinco voces con ritmos, impulsos y memorias propios. Su convivencia tensiona el cuarto, descompone la unidad de la experiencia y transforma la escritura en registro de una realidad que se reorganiza desde sus fisuras. Hacia el cierre, las voces se desprenden, los restos cobran espesor y el silencio adquiere consistencia material. La permanencia surge de la acumulación de resonancias, pliegues, huellas y respiraciones que el cuerpo y los objetos conservan. El poema final y el epílogo sitúan esa duración en un espacio abierto, donde el cuarto sigue respirando incluso cuando la voz se retira. Con versos de extensión variable, repeticiones y un repertorio de imágenes táctiles y luminosas, el libro articula una poética de la presencia residual, la memoria material y la continuidad de lo que permanece callado.",
+  "keywords": [
+    "poesía",
+    "voces",
+    "silencio",
+    "memoria",
+    "materia",
+    "permanencia",
+    "luz",
+    "sombra",
+    "aire",
+    "piel",
+    "error",
+    "escritura",
+    "cuerpo",
+    "respiración",
+    "resonancia",
+    "huella",
+    "restos",
+    "tiempo",
+    "espacio",
+    "habitación",
+    "muro",
+    "piedra",
+    "cal",
+    "vidrio",
+    "pliegue",
+    "ritmo",
+    "presencia",
+    "fisura",
+    "contorno",
+    "persistencia"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ontologia"
+    },
+    {
+      "@type": "Thing",
+      "name": "Metafísica"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Elipse"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/28.-el-libro-de-las-voces-calladas-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/28.El_Libro_de_las_Voces_Calladas.pdf",
+    "sha256": "45d517fe7baf9b159f59e6e7281740a97176d05388e8dec634e59c7fbf3b9c6e"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/o-inventario-das-coisas.jsonld",
+  "name": "O Inventário das Coisas",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875336",
+  "datePublished": "2026",
+  "numberOfPages": 65,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "O Inventário das Coisas, de Augusto La Fere, é um livro de poesia composto por 48 poemas dedicados à presença material dos objetos, articulados por três interlúdios, prólogo e epílogo. Cada composição observa uma coisa singular no ponto em que sua forma encontra uma função, uma resistência ou um limite: a chave corresponde à fechadura, a agulha atravessa a fibra, o sino transmite a vibração, o copo determina o volume que recebe, a porta sustenta uma abertura suspensa. A sequência reúne metal, pedra, papel, madeira, vidro, tecido, ar, luz e sombra, examinando superfícies, pesos, bordas, dobras, eixos, movimentos e marcas. O gesto humano aparece pela pressão exercida sobre a matéria, pela inscrição que deixa e pela alteração que provoca, mesmo quando o sujeito permanece ausente da cena. Os interlúdios retomam a moeda lançada ao ar, o impacto do prego na madeira e a escada cuja repetição perturba a medida do percurso, aprofundando as relações entre acaso, contato e descontinuidade. Entre os objetos observados estão o bilhete, o espelho, a bengala, o caderno, a poeira, o relógio, a tesoura, a máscara, a mola e a janela aberta. A organização em poemas breves e autônomos constrói uma investigação poética da materialidade, da precisão formal e das diferentes maneiras pelas quais as coisas conservam ou modificam sua configuração. O prólogo introduz o corte como acontecimento de delimitação; o epílogo, centrado numa fita métrica, apresenta a distância entre a marca numérica e o espaço efetivamente disponível. A obra propõe uma atenção à existência concreta dos objetos, à duração dos gestos e ao limite que torna cada forma perceptível.",
+  "keywords": [
+    "poesia",
+    "inventário",
+    "objetos",
+    "matéria",
+    "materialidade",
+    "forma",
+    "limite",
+    "corte",
+    "gesto",
+    "contato",
+    "superfície",
+    "borda",
+    "peso",
+    "pressão",
+    "medida",
+    "precisão",
+    "metal",
+    "pedra",
+    "madeira",
+    "vidro",
+    "papel",
+    "luz",
+    "sombra",
+    "tempo",
+    "movimento",
+    "repetição",
+    "intervalo",
+    "resistência",
+    "duração",
+    "permanência"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ontologia"
+    },
+    {
+      "@type": "Thing",
+      "name": "Conhecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Elipse"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/40.-o-inventario-das-coisas-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/40.O_Inventario_das_Coisas.pdf",
+    "sha256": "ec04a4588b97668d4f200c69aa426d96a11d1c63ba1ac721a337aef5f71e439a"
+  }
+}

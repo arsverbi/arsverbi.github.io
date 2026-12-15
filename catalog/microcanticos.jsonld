@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/microcanticos.jsonld",
+  "name": "Microcânticos",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875343",
+  "datePublished": "2026",
+  "numberOfPages": 60,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "Microcânticos, de Augusto La Fere, reúne quarenta e cinco poemas titulados, emoldurados por prólogo e epílogo, e apresenta uma forma fixa de cinco versos criada pelo autor a partir da adaptação do limerick à prosódia portuguesa. Conforme a nota autoral, o primeiro, o segundo e o quinto versos são decassílabos, preferencialmente heroicos ou sáficos; o terceiro e o quarto seguem a redondilha maior, em esquema de rimas AABBA. O último verso desempenha a função de selo, condensando, deslocando ou transfigurando o movimento das linhas anteriores. A sequência abre com a observação de vestígios materiais, como pedra, cinza, brasa, vidro, raiz, ferro e fóssil, em que transformação e permanência se manifestam pelo contato entre mãos, superfícies e elementos naturais. A investigação passa ao corpo, ao passo, à respiração, ao sangue e ao tremor, compondo uma percepção do mundo por meio de pequenos acontecimentos sensoriais. Portas, muros, pontes, poços, quartos e ruínas ampliam essa experiência para os limiares do espaço e as marcas da ausência. Fratura, cicatriz, eco e cansaço introduzem a persistência dos efeitos depois dos acontecimentos que os produziram. Na parte final, escuta, paciência, luz, inscrição, palavra, verso e epitáfio aproximam matéria e linguagem: a marca inscrita conserva o gesto, enquanto a enunciação transforma aquilo que nomeia. O Fecho retoma a pedra inaugural, e o epílogo prolonga a leitura para além da página. Cada microcântico funciona como unidade autônoma, articulada às demais por recorrências de gesto, resto, limite e duração.",
+  "keywords": [
+    "microcântico",
+    "poesia",
+    "limerick",
+    "métrica",
+    "decassílabo",
+    "redondilha",
+    "rima",
+    "selo",
+    "forma",
+    "verso",
+    "pedra",
+    "cinza",
+    "brasa",
+    "ferro",
+    "fóssil",
+    "corpo",
+    "gesto",
+    "matéria",
+    "silêncio",
+    "vestígio",
+    "resto",
+    "inscrição",
+    "palavra",
+    "ausência",
+    "permanência",
+    "memória",
+    "limiar",
+    "cicatriz",
+    "condensação",
+    "epílogo"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ontologia"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/47.-microcanticos-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/47.Microcanticos.pdf",
+    "sha256": "0c0d78426929945972cbad9907751032d8f54b3a7471d5607279d2404cf82e42"
+  }
+}

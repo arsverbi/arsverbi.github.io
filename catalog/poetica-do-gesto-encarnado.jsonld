@@ -1,0 +1,142 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "@id": "https://arsverbi.com.br/catalog/poetica-do-gesto-encarnado.jsonld",
+    "name": "Poética do Gesto Encarnado",
+    "author": {
+        "@type": "Person",
+        "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+        "name": "Augusto La Fere",
+        "sameAs": "https://isni.org/isni/0000000530552890"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+        "name": "Ars Verbi",
+        "url": "https://arsverbi.com.br"
+    },
+    "inLanguage": "pt-BR",
+    "isbn": "9786598874940",
+    "datePublished": "2025",
+    "numberOfPages": 66,
+    "bookFormat": "https://schema.org/EBook",
+    "genre": "Ensaio",
+    "description": "Poética do Gesto Encarnado, de Augusto La Fere, é um ensaio de teoria e crítica literária publicado pela Ars Verbi em 2025. A obra formula uma poética fundada na relação entre gesto, corpo, linguagem e presença, examinando a escritura como modo de sustentar experiências na materialidade do texto. Seu argumento central atribui ao gesto uma dimensão ética e formal: a palavra adquire densidade quando incorpora o peso daquilo que a origina. A investigação articula atenção, contenção, silêncio, ritmo, fragmento e permanência, confrontando a transformação da experiência em espetáculo e o emprego ornamental da linguagem.\r\n\r\nO desenvolvimento apresenta vinte e três seções numeradas que distinguem gesto e ação, discutem a corporeidade da escrita e os limites da representação, e investigam a recusa da exibição, o silêncio funcional e a presença do indizível na forma literária. A reflexão sobre fragmentação, falha, contorno e incompletude sustenta uma estética da permanência, na qual pausas e interrupções participam da organização do sentido. O ensaio também propõe aproximações críticas com Paul Celan, Simone Weil, Roland Barthes, Maurice Blanchot e Clarice Lispector, entre outros, e examina obras do próprio autor, incluindo Cartas para Ninguém, Clown, Silêncio Alto e O Sal da Palavra.\r\n\r\nNos capítulos finais, a teoria submete seus próprios pressupostos a exame, abordando os riscos do silêncio dogmático, da pureza estética e da exclusão de vozes marcadas pela urgência, pelo grito e pela denúncia. Duas notas críticas e a seção Última Estação prolongam essa autocrítica ao tratar do desejo de ser lido, da recepção, da acessibilidade e das responsabilidades do escritor. Com organização ensaística em tópicos breves e progressivos, a obra apresenta uma reflexão sobre a fidelidade ao gesto e a pluralidade dos modos de escrever, articulando formulação conceitual, leitura literária e revisão de seus próprios limites.",
+    "keywords": [
+        "Ensaio",
+        "poética",
+        "gesto",
+        "encarnação",
+        "corpo",
+        "linguagem",
+        "escrita",
+        "literatura",
+        "ética",
+        "estética",
+        "silêncio",
+        "presença",
+        "permanência",
+        "contenção",
+        "fragmento",
+        "falha",
+        "contorno",
+        "incompletude",
+        "ritmo",
+        "pausa",
+        "representação",
+        "espetáculo",
+        "performance",
+        "expressão",
+        "resistência",
+        "leitura",
+        "crítica",
+        "fidelidade",
+        "alteridade",
+        "sobrevivência"
+    ],
+    "about": [
+        {
+            "@type": "Thing",
+            "name": "Existência"
+        },
+        {
+            "@type": "Thing",
+            "name": "Permanência"
+        },
+        {
+            "@type": "Thing",
+            "name": "Ausência"
+        },
+        {
+            "@type": "Thing",
+            "name": "Presença"
+        },
+        {
+            "@type": "Thing",
+            "name": "Identidade"
+        },
+        {
+            "@type": "Thing",
+            "name": "Corpo"
+        },
+        {
+            "@type": "Thing",
+            "name": "Matéria"
+        },
+        {
+            "@type": "Thing",
+            "name": "Gesto"
+        },
+        {
+            "@type": "Thing",
+            "name": "Inscrição"
+        },
+        {
+            "@type": "Thing",
+            "name": "Palavra"
+        },
+        {
+            "@type": "Thing",
+            "name": "Linguagem"
+        },
+        {
+            "@type": "Thing",
+            "name": "Silêncio"
+        },
+        {
+            "@type": "Thing",
+            "name": "Voz"
+        },
+        {
+            "@type": "Thing",
+            "name": "Escrita"
+        },
+        {
+            "@type": "Thing",
+            "name": "Ontologia"
+        },
+        {
+            "@type": "Thing",
+            "name": "Conhecimento"
+        },
+        {
+            "@type": "Thing",
+            "name": "Fragmentação"
+        },
+        {
+            "@type": "Thing",
+            "name": "Elipse"
+        },
+        {
+            "@type": "Thing",
+            "name": "Condensação"
+        }
+    ],
+    "sameAs": "https://archive.org/details/05.-poetica-do-gesto-encarnado-compressed",
+    "encoding": {
+        "@type": "MediaObject",
+        "encodingFormat": "application/pdf",
+        "contentUrl": "https://arsverbi.com.br/assets/books/05.Poetica_do_Gesto_Encarnado.pdf",
+        "sha256": "e1f1437a6ca7eb8f1b74e1147f4bbcdb0f16cab34f82d67208e734237bb739a1"
+    }
+}

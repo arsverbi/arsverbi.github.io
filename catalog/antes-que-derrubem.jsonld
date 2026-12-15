@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/antes-que-derrubem.jsonld",
+  "name": "Antes que Derrubem",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875107",
+  "datePublished": "2024",
+  "numberOfPages": 113,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Prosa",
+  "description": "Antes que Derrubem, de Augusto La Fere, é uma novela de composição polifônica situada em Gramado, no Rio Grande do Sul. Publicada em 2024 e apresentada nesta edição digital de 2025, a narrativa parte de um requerimento de demolição voluntária: Nélio Vicente Ferreira solicita a retirada da própria casa, localizada na Rua das Perdizes, número 88. O imóvel desaparece sem obras, entulho ou registro de execução, e a ausência passa a mobilizar vizinhos, funcionários públicos, estudantes e jornalistas. Em vinte e um capítulos e um epílogo, depoimentos, documentos administrativos, reportagens, poemas, uma fábula e as seis partes do diário da auditora Lúcia Helena F. Martins reconstituem uma existência discreta por meio de lembranças incompletas e vestígios cotidianos. A investigação expõe os limites do arquivo burocrático diante de acontecimentos cuja permanência depende da memória de quem os testemunhou. Enquanto a administração procura uma irregularidade comprovável, os relatos revelam o cuidado de Nélio com os objetos, os hábitos, a linguagem e o espaço que habitou. O texto apócrifo que dá título à obra apresenta a desmontagem da casa como um gesto deliberado de despedida, preservando a ambiguidade entre desaparecimento material e transformação simbólica. A narrativa alterna vozes populares e registros formais para examinar apagamento, identidade, memória, dignidade e o vínculo entre habitar e permanecer. No epílogo, o testemunho de Odete Valdez restitui à casa uma presença fugidia, inscrita na paisagem e na recordação.",
+  "keywords": [
+    "demolição",
+    "casa",
+    "desaparecimento",
+    "memória",
+    "arquivo",
+    "documento",
+    "sindicância",
+    "burocracia",
+    "investigação",
+    "testemunho",
+    "depoimento",
+    "cartório",
+    "Gramado",
+    "Nélio",
+    "Lúcia",
+    "moradia",
+    "habitação",
+    "ausência",
+    "presença",
+    "vestígio",
+    "silêncio",
+    "gesto",
+    "identidade",
+    "esquecimento",
+    "permanência",
+    "vizinhança",
+    "paisagem",
+    "registro",
+    "cuidado",
+    "despedida"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Solidão"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ontologia"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Elipse"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    }
+  ],
+  "sameAs": "https://archive.org/details/20.-antes-que-derrubem-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/20.Antes_que_Derrubem.pdf",
+    "sha256": "542d965917d0d82794ebd4804f924cd5f98f57fb7eaa1f2610d46225f9a71754"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/sonho-e-polvora.jsonld",
+  "name": "Sonho e Pólvora",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875213",
+  "datePublished": "2026",
+  "numberOfPages": 78,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "Sonho e Pólvora reúne 63 poemas numerados, prólogo e epílogo em uma sequência que acompanha a formação, o exercício profissional e a aposentadoria de um policial. A voz em primeira pessoa registra a passagem do ingresso na corporação e do juramento à disciplina da farda, ao treinamento com armas e às primeiras patrulhas. A linguagem concisa aproxima aço, asfalto, rádio, sirene e pólvora das experiências de medo, obediência e transformação da identidade. Ao longo do serviço, a violência cotidiana atravessa decisões de sobrevivência, intervenções em conflitos, justificativas legais e relatórios administrativos. A tensão entre o vocabulário institucional e os acontecimentos vividos aparece de modo decisivo em Relatório, quando expressões burocráticas substituem a materialidade da agressão e da morte. A vida doméstica, o nascimento da filha, o casamento e o vínculo com o parceiro de trabalho introduzem outras formas de responsabilidade e revelam a permanência do serviço no corpo e na memória. Os poemas dedicados à culpa, à hipervigilância, à exaustão e ao diagnóstico de estresse pós-traumático aprofundam a dissociação entre conduta profissional e experiência íntima. A morte do companheiro, os rituais de homenagem e a devolução do equipamento conduzem à aposentadoria, marcada pela perda de referências e pela dificuldade de habitar a rotina civil. A composição utiliza versos breves, cortes abruptos, parênteses, imagens recorrentes e a repetição do rádio e do coldre como marcas de uma voz ferida. O epílogo retoma o ruído persistente após a devolução da farda, articulando trauma, memória, silêncio e identidade.",
+  "keywords": [
+    "poesia",
+    "polícia",
+    "policial",
+    "farda",
+    "pólvora",
+    "violência",
+    "medo",
+    "culpa",
+    "memória",
+    "trauma",
+    "silêncio",
+    "família",
+    "filha",
+    "esposa",
+    "parceiro",
+    "arma",
+    "rádio",
+    "sirene",
+    "patrulha",
+    "quartel",
+    "lei",
+    "justiça",
+    "morte",
+    "luto",
+    "aposentadoria",
+    "identidade",
+    "relatório",
+    "obediência",
+    "corpo",
+    "sobrevivência"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Luto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Solidão"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Elipse"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    }
+  ],
+  "sameAs": "https://archive.org/details/29.-sonho-e-polvora-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/29.Sonho_e_Polvora.pdf",
+    "sha256": "b8ed96f5b3d9c12fac451c21f321d34eed9383ce5dce38dcb93de5cc3e613abe"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+  "name": "Augusto La Fere",
+  "alternateName": "Sergio Augusto Ferreira Domingues",
+  "birthName": "Sergio Augusto Ferreira Domingues",
+  "birthDate": "1973-09-01",
+  "birthPlace": {
+    "@type": "Place",
+    "name": "Lapa, Paraná, Brasil"
+  },
+  "nationality": {
+    "@type": "Country",
+    "name": "Brasil"
+  },
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "ISNI",
+    "value": "0000000530552890",
+    "url": "https://isni.org/isni/0000000530552890"
+  },
+  "hasOccupation": [
+    {
+      "@type": "Occupation",
+      "name": "Escritor"
+    },
+    {
+      "@type": "Occupation",
+      "name": "Poeta"
+    },
+    {
+      "@type": "Occupation",
+      "name": "Ensaísta"
+    },
+    {
+      "@type": "Occupation",
+      "name": "Oficial da Polícia Militar"
+    }
+  ],
+  "affiliation": {
+    "@type": "Organization",
+    "name": "Polícia Militar do Paraná"
+  },
+  "alumniOf": [
+    {
+      "@type": "EducationalOrganization",
+      "name": "Academia Policial Militar do Guatupê"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Universidade Federal do Paraná"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Faculdade Aliança do Maranhão"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "LA Faculdades"
+    },
+    {
+      "@type": "OrganizationRole",
+      "roleName": "Mestrado",
+      "startDate": "2026",
+      "endDate": "2027",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Ivy Enber Christian University"
+      },
+      "description": "Master of Sciences in Education and Christian Ethics — Linha de Pesquisa: Metodologias e Práticas da Educação Básica e do Ensino Superior"
+    }
+  ],
+  "knowsLanguage": [
+    "pt-BR",
+    "es-AR",
+    "en-US"
+  ],
+  "knowsAbout": [
+    "Segurança Pública",
+    "Administração",
+    "Matemática",
+    "Educação",
+    "Tecnologias educacionais",
+    "Literatura brasileira",
+    "Filosofia da linguagem",
+    "Teoria literária",
+    "Linguística",
+    "Ficção narrativa",
+    "Poesia",
+    "Ontologia"
+  ],
+  "award": "Menção honrosa no II Concurso de Poesias da Revista Literária (2011)",
+  "description": "Augusto La Fere é o nome literário de Sérgio Augusto Ferreira Domingues, escritor brasileiro nascido em 1º de setembro de 1973, em Lapa, Paraná. Oficial da reserva da Polícia Militar do Paraná, concluiu o Curso de Formação de Oficiais em 2001 e exerceu funções de direção, administração, sistemas de informação, ensino e pesquisa institucional. Sua produção autoral abrange poesia, ficção, ensaio, filosofia, dramaturgia e composição musical.\n\nÉ bacharel em Administração de Empresas e licenciado em Pedagogia, Matemática e Letras Português e Espanhol. Possui especializações em educação, gestão, tecnologias digitais, avaliação educacional, língua portuguesa, literatura, linguística e matemática. Desenvolveu a atividade literária paralelamente à carreira profissional e acadêmica.\n\nSua bibliografia tem como marco Os Vinhedos de Belaste (2011), coletânea poética organizada em seis Vindimas. Na poesia, publicou livros-poemas, ciclos, formas breves e sequências narrativas, entre eles Alíneas, O Legado, R, O Que Permanece, O Sal da Palavra, O Livro dos Restos, O Inventário das Coisas, O Corpo que Pesa, Microcânticos e Ribeira. A prosa inclui Cartas para Ninguém, Antes que Derrubem, O Animal de Dentro, os livros de Silêncio Alto e VexOS: Reliquiae. Completam esse conjunto a dramaturgia Clown e o ciclo de letras musicais Portas e Janelas.\n\nPoética do Gesto Encarnado investiga as relações entre corpo, gesto, materialidade e linguagem; Ontologia dos Restos examina restos, camadas, inscrições e persistências. Em diferentes gêneros, a escrita de La Fere recorre à elipse, à condensação, à repetição e a correspondências internas, articulando questões de memória, ausência, identidade, silêncio e tempo.\n\nSua produção circula em português, espanhol e inglês, com títulos como Cartografía del Roce, Buscando a Borges, Otra Voz, Sacred Forms e Ashes of Bronze. O registro internacional ISNI identifica sua autoria e relaciona essa produção a um percurso bibliográfico comum.",
+  "email": "augustolafere@proton.me",
+  "sameAs": [
+    "https://medium.com/augustolafere",
+    "https://www.instagram.com/augustolafere/"
+  ],
+  "image": "https://arsverbi.com.br/assets/img/autor.jpg"
+}

@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/alineas.jsonld",
+  "name": "Alíneas",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598874926",
+  "datePublished": "2025",
+  "numberOfPages": 73,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "Alíneas, de Augusto La Fere, é uma coletânea de 55 poemas distribuídos em cinco ciclos que articulam fragmentação, memória, experiência corporal, paisagem e reflexão sobre a linguagem. Publicada originalmente em 2012 e reorganizada nesta edição digital de 2025, a obra reúne composições de diferentes períodos, aproximadas por afinidades temáticas e formais. A imagem da cartografia orienta o percurso: versos, vozes e lembranças aparecem como pontos de um território descontínuo, atravessado por silêncio, desejo, perda e transformação.\n\nEm Cartografias do Instante, poemas breves examinam o tempo, a passagem, o arrependimento e os vestígios das relações humanas. Geografias do Corpo aborda amor, erotismo, timidez, liberdade e identidade, alternando contenção verbal e imagens de expansão. Terras e Vozes desloca a atenção para personagens, espaços rurais e urbanos, gestos cotidianos, música e convivência, incluindo homenagens e experimentações sonoras. Arquiteturas da Alma aproxima recolhimento, espiritualidade, luto, guerra, criação e silêncio, com referências explícitas a Fernando Pessoa e à memória de pessoas nomeadas. Outras Margens reúne poemas sobre morte, sonho, esperança, tempo, desejo e continuidade, encerrando-se com Cartografia da Última Água, que retoma as imagens de viagem, mar e margem.\n\nA escrita combina concisão epigramática, lirismo intimista, disposição gráfica variável e procedimentos de repetição, elipse e associação imagética. A alternância entre poemas mínimos e composições mais extensas, assim como as vinhetas de abertura dos ciclos, reforça a estrutura de percursos múltiplos. O conjunto explora a relação entre palavra e silêncio, oferecendo uma unidade construída pela recorrência de símbolos, pelo movimento entre paisagens exteriores e interiores e pela permanência de experiências fragmentárias.",
+  "keywords": [
+    "Poesia",
+    "fragmento",
+    "memória",
+    "tempo",
+    "instante",
+    "corpo",
+    "silêncio",
+    "palavra",
+    "amor",
+    "desejo",
+    "ausência",
+    "identidade",
+    "liberdade",
+    "paisagem",
+    "cartografia",
+    "margem",
+    "espiritualidade",
+    "luto",
+    "sonho",
+    "viagem",
+    "esperança",
+    "cotidiano",
+    "metáfora"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Amor"
+    },
+    {
+      "@type": "Thing",
+      "name": "Desejo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Luto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Solidão"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Elipse"
+    }
+  ],
+  "sameAs": "https://archive.org/details/alineas",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/02.Alineas.pdf",
+    "sha256": "92ef84b81aef655237d783ea7ef85b092d28041efd5b66b39b19312679487714"
+  }
+}

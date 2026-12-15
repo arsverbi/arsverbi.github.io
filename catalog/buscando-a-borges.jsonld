@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/buscando-a-borges.jsonld",
+  "name": "Buscando a Borges",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "es-AR",
+  "isbn": "9786598875121",
+  "datePublished": "2025",
+  "numberOfPages": 65,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "Buscando a Borges reúne cincuenta poemas en español rioplatense que narran, mediante una secuencia lírica, el encuentro de un adolescente con la obra de Jorge Luis Borges y la persistencia de esa lectura en la vida adulta. El prólogo, El joven y el espejo, sitúa el comienzo de la búsqueda a los diecisiete años: un libro leído con desconcierto transforma la percepción del tiempo, de las palabras y de la propia identidad. Los primeros veinticinco poemas recorren la biblioteca del pueblo, los cuadernos de aprendizaje, el patio, los sueños circulares y la experiencia de escribir bajo la presencia de un maestro invisible. Tigres, espejos, laberintos, mapas y bibliotecas aparecen como motivos que el joven incorpora y modifica, hasta reconocer la necesidad de encontrar una voz propia. La segunda mitad traslada la búsqueda a Buenos Aires, donde el hombre maduro atraviesa el puerto, San Telmo, la plaza San Martín, cafés y calles que devuelven rastros de una memoria transformada. El Río de la Plata y los espacios urbanos acompañan la reflexión sobre el envejecimiento, la pérdida de nombres, la distancia entre el lector de ayer y el de hoy y el carácter imposible del regreso. El sueño del maestro, el diálogo en el laberinto y la carta al joven perdido desplazan la búsqueda hacia el reconocimiento de una escritura personal. El epílogo, El espejo abierto, y la coda, El último verbo, prolongan el movimiento circular entre lectura y creación. Con versos breves, imágenes concretas y variaciones sobre la memoria y el silencio, el libro construye un homenaje poético a Borges y una meditación sobre la formación de un escritor.",
+  "keywords": [
+    "poesía",
+    "Borges",
+    "lectura",
+    "escritura",
+    "memoria",
+    "adolescencia",
+    "madurez",
+    "biblioteca",
+    "espejo",
+    "laberinto",
+    "sueño",
+    "tiempo",
+    "identidad",
+    "silencio",
+    "palabra",
+    "maestro",
+    "aprendizaje",
+    "infinito",
+    "ciudad",
+    "Buenos",
+    "Aires",
+    "puerto",
+    "río",
+    "regreso",
+    "recuerdo",
+    "vejez",
+    "juventud",
+    "homenaje",
+    "voz",
+    "libro"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Solidão"
+    },
+    {
+      "@type": "Thing",
+      "name": "Conhecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    }
+  ],
+  "sameAs": "https://archive.org/details/25.-buscando-a-borges-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/25.Buscando_a_Borges.pdf",
+    "sha256": "9613f9716580013e25db63047066d6515ddc7ba59d8a2ac20fd4c398c75a419e"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/as-13-manifestacoes-do-amor.jsonld",
+  "name": "As 13 Manifestações do Amor",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875268",
+  "datePublished": "2026",
+  "numberOfPages": 102,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Prosa",
+  "description": "As 13 Manifestações do Amor, de Augusto La Fere, compõe uma narrativa em prosa poética sobre a transformação de um vínculo afetivo no decorrer da vida cotidiana. A edição digital de 2026 organiza treze manifestações do amor, acompanhadas por doze interlúdios, prólogo e epílogo. Eros apresenta o encontro casual na feira, a aproximação dos corpos e a descoberta do desejo; Ludus acompanha o jogo amoroso, o humor, os desencontros e a discussão; Philia desenvolve a amizade, a intimidade e a presença durante a doença. Storge desloca a atenção para a casa, os hábitos e a convivência familiar; Ágape investiga o cuidado diante do cansaço, da chuva e da vigília hospitalar; Caritas se concretiza nas pequenas práticas de amparo, inclusive diante do ferimento e do envelhecimento de um cão. Pragma examina a duração do compromisso nas falhas domésticas, nos objetos guardados e nos dias repetidos. Mania incorpora a inquietação, os rituais e o temor da perda; Philautia observa o reconhecimento do próprio corpo e a preservação da beleza; Xenia amplia o afeto ao acolhimento de visitantes e desconhecidos. Anteros aborda o reencontro, a reciprocidade e as memórias que permanecem sem conclusão; Amor Fati acompanha a aceitação da finitude e do tempo compartilhado. Eros Transcendental concentra o percurso em uma madrugada, na chaleira, no café e na respiração de quem permanece. A xícara lascada, o rádio defeituoso, a lâmpada intermitente, as maçãs, os bilhetes e o recibo repetem-se como vestígios materiais das relações. Os interlúdios introduzem a rua e seus ruídos como contraponto aos ambientes domésticos. O epílogo retoma os gestos iniciais e encerra a composição pela continuidade discreta da vida.",
+  "keywords": [
+    "amor",
+    "afeto",
+    "prosa",
+    "narrativa",
+    "encontro",
+    "desejo",
+    "intimidade",
+    "amizade",
+    "família",
+    "cuidado",
+    "compaixão",
+    "hospital",
+    "doença",
+    "convivência",
+    "compromisso",
+    "rotina",
+    "hábito",
+    "memória",
+    "perda",
+    "finitude",
+    "reconhecimento",
+    "acolhimento",
+    "hospitalidade",
+    "reciprocidade",
+    "reencontro",
+    "cotidiano",
+    "objetos",
+    "vestígios",
+    "permanência",
+    "interlúdios"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Amor"
+    },
+    {
+      "@type": "Thing",
+      "name": "Desejo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Elipse"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/35.-as-13-manifestacoes-do-amor-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/35.As_13_Manifestacoes_do_Amor.pdf",
+    "sha256": "e57f993a1921b0f5f9fcde02d8d378f24cf434c8da0f8753a6a161a6b797d40c"
+  }
+}

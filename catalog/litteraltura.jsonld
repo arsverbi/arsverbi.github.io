@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/litteraltura.jsonld",
+  "name": "LitterAltura",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875145",
+  "datePublished": "2025",
+  "numberOfPages": 131,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Ensaio",
+  "description": "LitterAltura, de Augusto La Fere, é um ensaio de reflexão literária organizado como uma arquitetura simbólica de pedra, torre e abismo. O prólogo, O Manifesto da Pedra, apresenta a palavra como matéria resistente, carregada de memória, e aproxima o trabalho da escrita da construção de um edifício sempre inacabado. Em dezesseis cantos distribuídos por três partes, a obra incorpora autores e tradições à imagem de uma torre de linguagem. Pedra reúne Homero, Dante, Camões, Cervantes e Shakespeare, examinando respectivamente o canto épico como fundação, a escada espiritual, o oceano convertido em coluna, a imaginação quixotesca e o palco como mirante coletivo. Torre percorre Fernando Pessoa, Jorge Luis Borges, Carlos Drummond de Andrade, Gabriel García Márquez e Clarice Lispector, relacionando heteronímia, labirinto, resistência cotidiana, memória comunitária e silêncio às estruturas da modernidade literária. Abismo convoca Rilke, Paul Celan, Kafka, Beckett, Simone Weil e Karl Popper para investigar o excesso do sublime, a linguagem ferida, a espera, a persistência, a atenção e a falibilidade do conhecimento. A metáfora arquitetônica articula leitura e criação como processos de construção, revisão e transmissão, nos quais cada escritor oferece um material e cada leitor testa a estabilidade do conjunto. O epílogo, O Mirante, devolve a altura conquistada à responsabilidade da leitura compartilhada. A nota final explicita a assimilação crítica dessas vozes como princípio compositivo da própria escrita do autor.",
+  "keywords": [
+    "literatura",
+    "ensaio",
+    "crítica",
+    "tradição",
+    "escrita",
+    "leitura",
+    "arquitetura",
+    "pedra",
+    "torre",
+    "abismo",
+    "altura",
+    "palavra",
+    "linguagem",
+    "memória",
+    "forma",
+    "canto",
+    "escada",
+    "mirante",
+    "intertextualidade",
+    "modernidade",
+    "poética",
+    "construção",
+    "fragmentação",
+    "silêncio",
+    "atenção",
+    "razão",
+    "revisão",
+    "herança",
+    "resistência",
+    "inacabamento"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ontologia"
+    },
+    {
+      "@type": "Thing",
+      "name": "Metafísica"
+    },
+    {
+      "@type": "Thing",
+      "name": "Conhecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/23.-litter-altura-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/23.LitterAltura.pdf",
+    "sha256": "99ed3c8fb4f376ad5a6ebb29324c3ffbb1548e00e944ca81eb185ebb6e22b51c"
+  }
+}

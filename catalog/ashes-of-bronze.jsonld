@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/ashes-of-bronze.jsonld",
+  "name": "Ashes of Bronze",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "en-US",
+  "isbn": "9786598875152",
+  "datePublished": "2025",
+  "numberOfPages": 108,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Prosa",
+  "description": "Ashes of Bronze is a work of mythic prose set in the aftermath and interior margins of the Trojan War. Its central figure, Eurynomos, is an overlooked Myrmidon whose labor consists of attending to the fallen, bearing the weight of unclaimed bodies, and preserving names that the language of heroic glory has abandoned. The narrative opens in the camp of Achilles, where an anonymous, disfigured corpse and a mysterious circle marked with a point disturb the stillness of the soldiers. Called by his recovered name and drawn into the designs of Thetis, Eurynomos descends toward a drowned ossuary and a chamber inhabited by remnants of those lost at sea. The encounter transforms the mark upon his chest into a burden of remembrance and a summons to gather the dead. Across fifteen chapters, interludes, and framing passages, the book revisits the death of Patroclus, the grief and return of Achilles, and the killing and desecration of Hector through the eyes of one who witnesses the cost of legendary deeds. Images of bronze, salt, dust, bone, water, and the recurring circular seal connect bodily remains to the fragility of identity and the ethics of burial. The prose draws on epic invocation, ritual gesture, dream, and recurring symbols to examine what survives violence when official remembrance follows only celebrated warriors. Translated into English by its author from an originally Portuguese text, the work gives narrative presence to the anonymous labor of mourning and to a figure whose task eventually unsettles even the gods.",
+  "keywords": [
+    "war",
+    "myth",
+    "Troy",
+    "Achilles",
+    "Patroclus",
+    "Hector",
+    "Eurynomos",
+    "Thetis",
+    "Myrmidons",
+    "bronze",
+    "ash",
+    "salt",
+    "sea",
+    "bones",
+    "burial",
+    "bodies",
+    "death",
+    "memory",
+    "names",
+    "silence",
+    "glory",
+    "mourning",
+    "witness",
+    "ritual",
+    "identity",
+    "remains",
+    "descent",
+    "return",
+    "fate",
+    "epic"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Luto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ontologia"
+    },
+    {
+      "@type": "Thing",
+      "name": "Metafísica"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/17.-ashes-of-bronze-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/17.Ashes_of_Bronze.pdf",
+    "sha256": "c85d8414ee1e27bdd26ea02f13fcdc33f8c90b501517c02bf691eb7406726bc0"
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/pequenos-mundos.jsonld",
+  "name": "Pequenos Mundos",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875206",
+  "datePublished": "2026",
+  "numberOfPages": 112,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Prosa",
+  "description": "Pequenos Mundos, de Augusto La Fere, reúne oitenta microcontos distribuídos em cinco conjuntos de dezesseis textos, articulados pela observação dos acontecimentos discretos da vida cotidiana. O prólogo propõe uma leitura aberta, na qual cada fragmento constitui uma cena autônoma e pode ser retomado em diferentes momentos. Em Instantes que Valem o Dia, a atenção recai sobre experiências breves, como o pão recém-assado, a chuva de verão, a feira, uma bola devolvida às crianças e um bilhete encontrado no bolso. Pequenos Encantos acompanha objetos e hábitos que modificam a percepção de si e do outro: um vestido, um relógio herdado, um disco de vinil, uma xícara escolhida para o café e uma carta enviada pelo correio. Entre Sorrisos e Desvios reúne aproximações afetivas, reencontros, conversas e coincidências que alteram trajetos comuns, frequentemente por meio de diálogos e gestos mínimos. Quando o Verde Invade o Cinza aproxima paisagens rurais e espaços urbanos, observando jardins, hortas, sementes, árvores, rios e formas de convivência com a natureza. Pequenos Ritos de Todo Dia se concentra em tarefas domésticas e práticas repetidas, como varrer a calçada, preparar a mesa, costurar um botão e regar plantas, reconhecendo nelas continuidade, cuidado e memória. Com narradores e personagens variados, os textos empregam concisão, detalhes sensoriais e desfechos de pequena inflexão, capazes de deslocar o olhar sem impor um enredo unificador. O epílogo retoma a permanência desses mundos simultâneos, cuja importância emerge da atenção dedicada aos acontecimentos aparentemente insignificantes.",
+  "keywords": [
+    "microcontos",
+    "cotidiano",
+    "instantes",
+    "gestos",
+    "rotina",
+    "memória",
+    "afetos",
+    "encontros",
+    "amizade",
+    "cuidado",
+    "convivência",
+    "infância",
+    "cidade",
+    "bairro",
+    "praça",
+    "feira",
+    "natureza",
+    "plantas",
+    "horta",
+    "jardim",
+    "sementes",
+    "objetos",
+    "rituais",
+    "observação",
+    "delicadeza",
+    "permanência",
+    "detalhes",
+    "sensações",
+    "narrativas",
+    "simplicidade"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Amor"
+    },
+    {
+      "@type": "Thing",
+      "name": "Desejo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Solidão"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Elipse"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/26.-pequenos-mundos-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/26.Pequenos_Mundos.pdf",
+    "sha256": "dced2f917d0109dcf708d5a3172804d0a2c5cd41626a11ec9b8286418512433d"
+  }
+}

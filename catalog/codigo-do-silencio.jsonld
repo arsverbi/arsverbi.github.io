@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/codigo-do-silencio.jsonld",
+  "name": "Código do Silêncio",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875022",
+  "datePublished": "2025",
+  "numberOfPages": 83,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "Código do Silêncio, de Augusto La Fere, é uma coletânea de poesia publicada em edição digital pela Ars Verbi em 2025. Reúne sessenta e um poemas distribuídos em quatro partes, além de um poema no prólogo e outro no epílogo. A obra acompanha o silêncio como matéria sensível da vida urbana, dos ambientes domésticos e das relações humanas. Ruídos mecânicos, deslocamentos cotidianos, objetos abandonados e vestígios afetivos compõem uma investigação poética da experiência contemporânea, marcada por cansaço, espera, fragmentação e memória.\n\nA primeira parte, Anatomia da Névoa, examina o corpo submetido aos ritmos da cidade: transportes, semáforos, relógios, escritórios e aparelhos são descritos por imagens anatômicas, hidráulicas e fisiológicas. A segunda, Crônica da Casa Vazia, converte móveis, portas, quartos, paredes e objetos em arquivos da convivência e da ausência. Na terceira, Economia dos Afetos, o vocabulário da contabilidade, do mercado, da logística e do trabalho estrutura poemas sobre amor, solidão, produtividade e desgaste emocional. A quarta, Geologia do Vazio, aproxima tempo, esquecimento e existência de fenômenos físicos e materiais, como erosão, poeira, falhas, inércia e sedimentação.\n\nA escrita recorre ao verso livre, à personificação e à transferência sistemática de terminologias técnicas para situações íntimas. A justaposição de registros científicos, econômicos e domésticos produz metáforas de densidade material, enquanto o encadeamento das quatro partes desloca a observação da cidade para os resíduos da memória. O prólogo, A Pronúncia do Amanhã, apresenta o despertar urbano como emergência da linguagem. O epílogo, O Que Permanece no Ar, reúne os motivos do livro na imagem de uma matéria suspensa entre ausência e vestígio, concluindo a investigação sobre os modos de persistência do silêncio.",
+  "keywords": [
+    "poesia",
+    "silêncio",
+    "código",
+    "cidade",
+    "urbanidade",
+    "cotidiano",
+    "cansaço",
+    "tempo",
+    "memória",
+    "ausência",
+    "corpo",
+    "máquina",
+    "transporte",
+    "semáforo",
+    "ruído",
+    "espera",
+    "casa",
+    "objeto",
+    "poeira",
+    "vestígio",
+    "solidão",
+    "afeto",
+    "economia",
+    "trabalho",
+    "desgaste",
+    "linguagem",
+    "sombra",
+    "esquecimento",
+    "gesto",
+    "permanência"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Solidão"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Elipse"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/16.-codigo-do-silencio-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/16.Codigo_do_Silencio.pdf",
+    "sha256": "be7a49403e8e08ef196955d13cd620e5e8f4c5af2d6a60a1814cc04f4ae23706"
+  }
+}

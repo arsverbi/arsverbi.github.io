@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/silencio-alto-carne.jsonld",
+  "name": "Silêncio Alto: Carne",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786501626482",
+  "datePublished": "2025",
+  "numberOfPages": 370,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Prosa",
+  "description": "Silêncio Alto: Carne, de Augusto La Fere, encerra a trilogia Silêncio Alto em vinte e dois capítulos centrados em Rosa Cândido, mãe de Marcelo, jovem incorporado à Cidadela. A assinatura de uma ficha de autorização inaugura a ausência do filho, que permanece oficialmente ativo enquanto deixa vazios seu quarto, a cadeira e a mesa da família. A camisa dobrada, a xícara de café, os pratos, o rádio e os documentos domésticos tornam palpável a distância entre a linguagem administrativa e a experiência materna. Ao redor de Rosa, o marido Adeimir refugia-se na regularidade dos hábitos; Daniel, Luciana e Márcia vivem seus próprios impasses; e o neto Murilo desenha linhas e caminhos que oferecem outra maneira de procurar o desaparecido. Dois encontros fugazes com Marcelo intensificam a dúvida sobre o que resta de sua identidade sob o uniforme. Tânia preserva secretamente peças destinadas ao descarte, enquanto Marta, antiga professora, devolve uma prova na qual o rapaz escrevera sobre obedecer e permanecer inteiro. Rosa percorre repartições em busca de um endereço e de um meio de entregar uma mensagem. Formulários, validações de domicílio, dados duplicados e protocolos convertem o vínculo familiar em situação cadastral, embora ela insista em reconhecer a pessoa por trás da função. Nos capítulos finais, o desgaste do corpo, o cuidado com os demais filhos, a memória material e a pergunta sobre a sobrevivência de Marcelo conduzem à resposta própria de Rosa. O capítulo Carne devolve a experiência à espessura dos gestos comuns, da cozinha e da espera, encerrando a série com uma presença ambígua à porta. A prosa de frases contidas, objetos recorrentes e silêncios familiares investiga a persistência do afeto diante do apagamento institucional.",
+  "keywords": [
+    "cidadela",
+    "carne",
+    "rosa",
+    "marcelo",
+    "família",
+    "maternidade",
+    "filiação",
+    "ausência",
+    "presença",
+    "espera",
+    "silêncio",
+    "cuidado",
+    "memória",
+    "identidade",
+    "obediência",
+    "instituição",
+    "burocracia",
+    "cadastro",
+    "documento",
+    "camisa",
+    "cozinha",
+    "mesa",
+    "café",
+    "caderno",
+    "desenho",
+    "caminho",
+    "corpo",
+    "gesto",
+    "permanência",
+    "retorno"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Solidão"
+    },
+    {
+      "@type": "Thing",
+      "name": "Conhecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    }
+  ],
+  "sameAs": "https://archive.org/details/45.-silencio-alto-carne-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/45.Silencio_Alto_Carne.pdf",
+    "sha256": "a259ad067747948edf7905e1531175de3e7dfa8a32e746d7fa1a34ab1ed25279"
+  }
+}

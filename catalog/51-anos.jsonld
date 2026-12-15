@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/51-anos.jsonld",
+  "name": "51 Anos",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875275",
+  "datePublished": "2026",
+  "numberOfPages": 277,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "51 Anos é um diário poético de Augusto La Fere, organizado em 257 poemas breves e datados que acompanham o intervalo entre 1º de setembro de 2024 e 29 de agosto de 2025. A edição digital, publicada em 2026, reúne prólogo, sequência cronológica de registros, epílogo e calendário de consulta. O aniversário que inaugura o percurso serve como marco para observar a maturidade por meio do trabalho, das rotinas, das hesitações e das pequenas alterações da percepção. Cada entrada se concentra em um dia, frequentemente reduzido a poucos versos, registrando a luz da manhã, o peso do corpo, a organização das tarefas, a variação do humor e a relação entre atenção e cansaço. A sucessão dos meses constrói um movimento de continuidade: os encerramentos de semana e de mês estabelecem pausas, enquanto o retorno às atividades evidencia a repetição transformadora do cotidiano. As imagens da janela, da rua, da mesa, do vento e da chuva oferecem pontos concretos de observação, associados a disciplina, memória, lucidez e passagem do tempo. Os poemas preservam diferenças sutis entre dias próximos, explorando a medida do possível e a adaptação aos limites pessoais. O prólogo apresenta a escrita diária como exercício de escuta e registro; o epílogo revisita a travessia e reconhece na regularidade do gesto uma forma de sustentar a presença. A composição emprega dicção sóbria, versos curtos e recorrências de ritmo, foco e silêncio para acompanhar o amadurecimento sem converter a experiência em relato linear de acontecimentos excepcionais. O calendário final permite localizar cada poema pela data, reforçando a correspondência entre forma literária e duração vivida. O colofão registra a conclusão da edição digital em março de 2026, em Lapa, Paraná.",
+  "keywords": [
+    "poesia",
+    "diário",
+    "maturidade",
+    "idade",
+    "aniversário",
+    "tempo",
+    "cotidiano",
+    "rotina",
+    "trabalho",
+    "disciplina",
+    "atenção",
+    "presença",
+    "memória",
+    "lucidez",
+    "constância",
+    "cansaço",
+    "corpo",
+    "gesto",
+    "silêncio",
+    "percepção",
+    "observação",
+    "duração",
+    "calendário",
+    "ciclo",
+    "continuidade",
+    "passagem",
+    "escrita",
+    "instante",
+    "repetição",
+    "equilíbrio"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Conhecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ontologia"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/34.51-anos-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/34.51_Anos.pdf",
+    "sha256": "d3f4e07e11f7affe1b6c8665bf02b6427e73e847038d47f515bb3d8b64d01791"
+  }
+}

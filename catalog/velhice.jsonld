@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/velhice.jsonld",
+  "name": "Velhice",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875046",
+  "datePublished": "2025",
+  "numberOfPages": 84,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "Velhice, de Augusto La Fere, é um livro de poesia com copyright de 2023, publicado em edição digital pela Ars Verbi em 2025, com ilustrações e capa de Belén Mietta. Reúne sessenta e seis poemas distribuídos em três movimentos de vinte e dois textos, acompanhados de apresentação, prólogo e epílogo. A obra acompanha a experiência do envelhecimento pela relação entre o corpo, o espaço doméstico, a memória e a aproximação da morte. A casa participa da composição como presença ativa: seus cômodos e objetos conservam marcas de ações interrompidas e de pessoas ausentes.\n\nO primeiro movimento, O corpo e a casa, aproxima o desgaste físico da imobilidade das coisas. Porta, cadeira, copo, relógio, espelho, roupas e escada tornam sensíveis a solidão e a transformação das possibilidades corporais. O segundo, A memória e a falta, acompanha lembranças inscritas em fotografias, cartas, receitas, canções, cheiros e objetos sem uso; a distância entre o vestígio preservado e a vida que o produziu organiza os poemas. O terceiro, O sonho e a suspensão, reúne gestos que permanecem por cumprir, projetos adiados, palavras não pronunciadas e imagens de interrupção. Seu último poema, Último suspiro, aproxima a cessação da vida do esgotamento de um sonho.\n\nPredominam versos breves, dicção contida, enumerações de elementos cotidianos e imagens de desgaste, frio, poeira e silêncio. A repetição de objetos entre os movimentos produz continuidade sem apagar suas mudanças de função: o relógio, por exemplo, pode insistir na passagem das horas ou registrar um instante paralisado. O prólogo, Entre restos e silêncio, apresenta a velhice como permanência diante de uma morte retardada; o epílogo, Permanência do pó, retoma a casa e seus vestígios sob a forma de uma duração residual. As ilustrações em desenho reforçam a dimensão material e doméstica do conjunto.",
+  "keywords": [
+    "poesia",
+    "velhice",
+    "envelhecimento",
+    "corpo",
+    "casa",
+    "memória",
+    "ausência",
+    "presença",
+    "silêncio",
+    "solidão",
+    "morte",
+    "tempo",
+    "espera",
+    "permanência",
+    "poeira",
+    "desgaste",
+    "gesto",
+    "objeto",
+    "cadeira",
+    "porta",
+    "janela",
+    "relógio",
+    "espelho",
+    "fotografia",
+    "carta",
+    "sonho",
+    "suspensão",
+    "esquecimento",
+    "frio",
+    "vestígio"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Luto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Solidão"
+    },
+    {
+      "@type": "Thing",
+      "name": "Elipse"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/14.-velhice-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/14.Velhice.pdf",
+    "sha256": "28873a9951da8966794258d91c84cc6d3641f475b020798f4f26aa0fd04a5045"
+  }
+}

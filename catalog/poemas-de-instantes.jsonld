@@ -1,0 +1,130 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/poemas-de-instantes.jsonld",
+  "name": "Poemas de Instantes",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598874964",
+  "datePublished": "2025",
+  "numberOfPages": 144,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "Poemas de Instantes, de Augusto La Fere, é uma coletânea de 120 poemas breves, publicada originalmente em 2018 e apresentada em edição digital pela Ars Verbi em 2025. Organizada em doze conjuntos de dez poemas, a obra toma acontecimentos cotidianos, impressões sensoriais e encontros fugazes como matéria de uma escrita concentrada na experiência imediata. O café que esfria, o movimento da maré, uma roupa escolhida, uma conversa prolongada ou a espera numa estação constituem situações nas quais o instante adquire espessura afetiva e poética.\n\nOs ciclos Café & Manhãs e Amor & Afeto abordam os rituais do despertar, a intimidade, a saudade e a convivência. Praia & Mar acompanha o contato entre corpo, água e paisagem, enquanto Moda & Aparência investiga a apresentação de si, a roupa e o olhar alheio. Noite & Cidade reúne cenas de ruas, bares, música e encontros; Viagem & Aventura desloca a atenção para estradas, mapas, travessias e descobertas. Flores & Natureza observa jardins, estações, aromas e pequenas transformações ambientais. Comida & Drinks relaciona sabores e bebidas a lembranças, conversas e afetos. Autoestima & Bem-estar concentra-se no cuidado de si e na autonomia pessoal, e Pequenos Prazeres recolhe experiências domésticas de satisfação discreta. Os dois conjuntos finais, Entre Partidas & Chegadas e Entre Copos & Conversas, exploram despedidas, deslocamentos, esperas e vínculos criados em situações compartilhadas.\n\nA linguagem privilegia versos curtos, imagens acessíveis, humor ocasional e mudanças sutis de perspectiva. Alguns poemas exploram a disposição gráfica das palavras, a simultaneidade de enunciados e a imagem visual, ampliando os modos de registrar uma experiência transitória. O prólogo e o epílogo associam a atenção ao presente à persistência da lembrança, conferindo unidade à diversidade temática. A coletânea articula observação, afetividade e concisão para registrar as formas pelas quais o cotidiano se converte em memória.",
+  "keywords": [
+    "poesia",
+    "instante",
+    "cotidiano",
+    "tempo",
+    "memória",
+    "atenção",
+    "café",
+    "manhã",
+    "amor",
+    "afeto",
+    "saudade",
+    "praia",
+    "mar",
+    "água",
+    "moda",
+    "aparência",
+    "identidade",
+    "noite",
+    "cidade",
+    "viagem",
+    "aventura",
+    "flores",
+    "natureza",
+    "sabor",
+    "conversa",
+    "autoestima",
+    "cuidado",
+    "prazer",
+    "despedida",
+    "encontro"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Amor"
+    },
+    {
+      "@type": "Thing",
+      "name": "Desejo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Elipse"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/09.-poemas-de-instantes-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/09.Poemas_de_Instantes.pdf",
+    "sha256": "ec684526667564c00fdf26d91ae5ce03d8c05bae474644d94c8ada3983e83b7b"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/minimas-eternidades.jsonld",
+  "name": "Mínimas Eternidades",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875220",
+  "datePublished": "2026",
+  "numberOfPages": 127,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "Mínimas Eternidades é um livro de poesia que investiga a permanência do instante por meio de imagens de luz, matéria, silêncio, respiração e gesto. Publicada em edição digital de 2026, a obra organiza cento e oito poemas em cinco partes, acompanhadas por prólogo e epílogo. Em Exposição, a paisagem antecede o encontro: pedra, pó, água, sombra, vento e horizonte constituem um mundo em estado de espera, no qual o tempo se acumula nas superfícies e a existência se anuncia em movimentos mínimos. Manifestação introduz a proximidade entre presenças, o calor do toque, o murmúrio dos objetos e a emergência do amor nos intervalos da vida cotidiana. Interiorização desloca essas experiências para a memória, fazendo do quarto, da palavra, do espelho e da pele lugares onde persistem gestos, vozes e temperaturas ausentes. Em Dissolução, as formas perdem contorno sem extinguir seus vestígios: a névoa, a areia, o pólen, a água e o ar acolhem o desaparecimento como transformação da matéria e da percepção. Formas Invertidas retoma os elementos anteriores em sentido renovado, convertendo gravidade em leveza, ausência em estrutura e fim em reaparição. A sequência utiliza versos breves, recorrência lexical, imagens sensoriais e variações de perspectiva para construir um percurso circular, encerrado pelo retorno do amor ao espaço entre o instante e o eterno. A relação entre corpo e paisagem, a memória incorporada aos objetos e a continuidade do gesto constituem os principais eixos de leitura. O colofão registra a conclusão da edição digital em fevereiro de 2026, em Lapa, Paraná.",
+  "keywords": [
+    "poesia",
+    "eternidade",
+    "instante",
+    "tempo",
+    "memória",
+    "permanência",
+    "silêncio",
+    "ausência",
+    "presença",
+    "amor",
+    "gesto",
+    "corpo",
+    "matéria",
+    "luz",
+    "sombra",
+    "pedra",
+    "água",
+    "vento",
+    "ar",
+    "névoa",
+    "pó",
+    "pólen",
+    "areia",
+    "horizonte",
+    "respiração",
+    "toque",
+    "calor",
+    "espelho",
+    "dissolução",
+    "retorno"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Amor"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ontologia"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/33.-minimas-eternidades-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/33.Minimas_Eternidades.pdf",
+    "sha256": "3e8b41853bbba9daf2271d6a0707e16f5fc269b327c36b8bf4f101964d7cca76"
+  }
+}

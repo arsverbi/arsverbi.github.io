@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/o-corpo-que-pesa.jsonld",
+  "name": "O Corpo que Pesa",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875350",
+  "datePublished": "2026",
+  "numberOfPages": 94,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "O Corpo que Pesa, de Augusto La Fere, articula uma travessia poética da experiência corporal por meio de sonetos distribuídos em seis atos, antecedidos pelo poema Antes e encerrados pela Coda. A sequência acompanha a carne como lugar de pressão, inscrição, sofrimento e persistência, investigando a relação entre gesto, linguagem, reconhecimento social e memória material. Em O Despertar do Corpo, a pele, o osso, a respiração e o chão instauram uma percepção anterior à nomeação, marcada pelo peso invisível e pela contenção da voz. A Ilusão do Espetáculo examina o corpo exposto à cena, ao espelho, à fala imposta e à performance, acompanhando a falha como interrupção das formas de representação. O Corpo em Ruína reúne experiências de hospital, fratura, guerra, exclusão e resistência, com referências a Antígona, Pasolini e Joana d’Arc, aproximando sofrimento individual e violência coletiva. O Corpo como Fronteira investiga consentimento, bisturi, formulário, genoma, censura e transfusão, ressaltando os conflitos entre autonomia física, classificação institucional e intervenção médica. O Corpo como Linguagem transforma veias, cicatrizes, tato, ossos e hesitações em recursos de escrita, concebendo a corporeidade como registro vivo das experiências. Em O Corpo que Permanece, cinza, pó, vestígio e ausência conduzem a uma reflexão sobre a sobrevivência do gesto depois da perda da forma. A numeração seletiva dos sonetos alcança o número cem e estrutura um percurso de transformação, cujo fecho recupera o corpo como permanência inscrita na matéria.",
+  "keywords": [
+    "corpo",
+    "carne",
+    "peso",
+    "poesia",
+    "soneto",
+    "gesto",
+    "matéria",
+    "pele",
+    "osso",
+    "respiração",
+    "silêncio",
+    "dor",
+    "pressão",
+    "linguagem",
+    "escrita",
+    "memória",
+    "vestígio",
+    "resto",
+    "permanência",
+    "identidade",
+    "fronteira",
+    "consentimento",
+    "formulário",
+    "violência",
+    "resistência",
+    "cicatriz",
+    "ausência",
+    "presença",
+    "ruína",
+    "inscrição"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ontologia"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/46.-o-corpo-que-pesa-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/46.O_Corpo_que_Pesa.pdf",
+    "sha256": "3a1f1dc221eaf66470f70f1c8c9919d7e445c635fdafced374416d9d1234ee8e"
+  }
+}

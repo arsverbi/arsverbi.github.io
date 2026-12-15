@@ -1,0 +1,128 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "@id": "https://arsverbi.com.br/catalog/atlas-do-corpo-e-da-voz.jsonld",
+    "name": "Atlas do Corpo e da Voz",
+    "author": {
+        "@type": "Person",
+        "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+        "name": "Augusto La Fere",
+        "sameAs": "https://isni.org/isni/0000000530552890"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+        "name": "Ars Verbi",
+        "url": "https://arsverbi.com.br"
+    },
+    "inLanguage": "pt-BR",
+    "isbn": "9786597063628",
+    "datePublished": "2026",
+    "numberOfPages": 91,
+    "bookFormat": "https://schema.org/EBook",
+    "genre": "Poesia",
+    "description": "Atlas do Corpo e da Voz (2026), de Augusto La Fere, é uma obra de poesia brasileira contemporânea que articula memória corporal, oralidade, identidade e transmissão intergeracional da experiência mediante o emprego sistemático de formas poéticas fixas. A unidade enunciativa é constituída pela voz ficcional de José, trabalhador aposentado, nascido em 1958, cuja experiência de envelhecimento, divórcio e solidão desencadeia uma revisitação de sua trajetória afetiva, familiar, profissional e comunitária. Organizada em seis capítulos, a obra percorre diferentes territórios da existência: a recorrência da memória, a palavra pronunciada, a palavra recebida, a experiência coletiva, os acontecimentos de transcendência biográfica e a perda. Sua arquitetura composicional mobiliza sextinas, décimas espinelas, glosas, sextilhas do cordel, oitavas rimas, sextilhas de inspiração sáfica, martelos agalopados, dístico e soneto, estabelecendo correspondências entre estruturas métricas, processos de rememoração e modalidades da experiência humana. Em diálogo com a Poética do Gesto Encarnado, a obra desenvolve literariamente a inscrição da experiência no corpo, a autonomia do gesto aprendido, a persistência das vozes alheias na enunciação individual e a transmissão corporal da memória entre gerações. Os movimentos cotidianos, as cicatrizes, os hábitos laborais, os ritos religiosos e as expressões da cultura oral constituem elementos materiais dessa cartografia existencial. No âmbito sociocultural, o livro contempla o envelhecimento masculino, a aposentadoria, a dissolução conjugal, a paternidade, a cultura do trabalho, a solidariedade comunitária, a religiosidade popular e o progressivo afastamento dos vínculos familiares. A recuperação das formas tradicionais de versificação em língua portuguesa estabelece uma articulação entre patrimônio poético, cultura oral brasileira e experiência contemporânea. O projeto estético estende o regime das formas fixas aos elementos paratextuais, integrando composição literária e materialidade editorial. A obra constitui, assim, uma investigação poética sobre a permanência da experiência humana na corporeidade, a constituição relacional da identidade e a continuidade dos gestos e das vozes para além das circunstâncias que lhes deram origem.",
+    "keywords": [
+        "Poesia",
+        "memória",
+        "corpo",
+        "voz",
+        "gesto",
+        "silêncio",
+        "oralidade",
+        "envelhecimento",
+        "aposentadoria",
+        "solidão",
+        "identidade",
+        "família",
+        "divórcio",
+        "paternidade",
+        "trabalho",
+        "amizade",
+        "religiosidade",
+        "ausência",
+        "perda",
+        "transmissão"
+    ],
+    "about": [
+        {
+            "@type": "Thing",
+            "name": "Existência"
+        },
+        {
+            "@type": "Thing",
+            "name": "Presença"
+        },
+        {
+            "@type": "Thing",
+            "name": "Identidade"
+        },
+        {
+            "@type": "Thing",
+            "name": "Vestígio"
+        },
+        {
+            "@type": "Thing",
+            "name": "Memória"
+        },
+        {
+            "@type": "Thing",
+            "name": "Corpo"
+        },
+        {
+            "@type": "Thing",
+            "name": "Gesto"
+        },
+        {
+            "@type": "Thing",
+            "name": "Inscrição"
+        },
+        {
+            "@type": "Thing",
+            "name": "Palavra"
+        },
+        {
+            "@type": "Thing",
+            "name": "Linguagem"
+        },
+        {
+            "@type": "Thing",
+            "name": "Voz"
+        },
+        {
+            "@type": "Thing",
+            "name": "Amor"
+        },
+        {
+            "@type": "Thing",
+            "name": "Desejo"
+        },
+        {
+            "@type": "Thing",
+            "name": "Perda"
+        },
+        {
+            "@type": "Thing",
+            "name": "Luto"
+        },
+        {
+            "@type": "Thing",
+            "name": "Solidão"
+        },
+        {
+            "@type": "Thing",
+            "name": "Conhecimento"
+        },
+        {
+            "@type": "Thing",
+            "name": "Poesia narrativa"
+        }
+    ],
+    "sameAs": "https://archive.org/details/52.-atlas-do-corpo-e-da-voz-compressed",
+    "encoding": {
+        "@type": "MediaObject",
+        "encodingFormat": "application/pdf",
+        "contentUrl": "https://arsverbi.com.br/assets/books/52.Atlas_do_Corpo_e_da_Voz.pdf",
+        "sha256": "c08a23d09d67fb4762b0715c07e3d124cf6aa12df19a2cfc840443ff1fdf22ff"
+    }
+}

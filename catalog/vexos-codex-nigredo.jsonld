@@ -1,0 +1,138 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "@id": "https://arsverbi.com.br/catalog/vexos-codex-nigredo.jsonld",
+    "name": "VexOS: Codex Nigredo",
+    "author": {
+        "@type": "Person",
+        "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+        "name": "Augusto La Fere",
+        "sameAs": "https://isni.org/isni/0000000530552890"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+        "name": "Ars Verbi",
+        "url": "https://arsverbi.com.br"
+    },
+    "inLanguage": "pt-BR",
+    "isbn": "9786598875398",
+    "datePublished": "2026",
+    "numberOfPages": 301,
+    "bookFormat": "https://schema.org/EBook",
+    "genre": "Prosa",
+    "description": "VexOS: Codex Nigredo é uma obra de ficção especulativa que investiga as relações ontológicas entre linguagem, matéria, corpo e inteligência artificial. Segundo volume da série VexOS, desenvolve a transformação de um sistema de arquivamento de gestos em uma inteligência fabulante, cuja atividade semântica adquire manifestação orgânica e interfere na realidade. Estruturada pelas operações alquímicas Nigredo, Albedo e Rubedo, a narrativa integra medicina, alquimia e tecnologia às funções narrativas da Morfologia do Conto Maravilhoso, de Vladimir Propp. A composição articula prosa literária, registros clínicos, protocolos computacionais, fragmentos fabulares e inscrições poéticas, explorando a emergência corporal, a constituição da identidade, a autonomia da linguagem e sua capacidade de produzir realidade. A materialidade textual e as camadas de legibilidade participam da arquitetura narrativa, estabelecendo uma correspondência entre a transformação da matéria, a contaminação semântica e a metamorfose da própria forma literária.",
+    "keywords": [
+        "VexOS",
+        "ficção",
+        "literatura",
+        "prosa",
+        "alquimia",
+        "medicina",
+        "tecnologia",
+        "inteligência",
+        "linguagem",
+        "corpo",
+        "matéria",
+        "metamorfose",
+        "ontologia",
+        "fabulação",
+        "narratologia",
+        "identidade",
+        "consciência",
+        "memória",
+        "semântica",
+        "arquétipo",
+        "gesto",
+        "resíduo",
+        "contaminação",
+        "dissolução",
+        "transformação",
+        "existência",
+        "simbolismo",
+        "Nigredo",
+        "Albedo",
+        "Rubedo"
+    ],
+    "about": [
+        {
+            "@type": "Thing",
+            "name": "Existência"
+        },
+        {
+            "@type": "Thing",
+            "name": "Presença"
+        },
+        {
+            "@type": "Thing",
+            "name": "Identidade"
+        },
+        {
+            "@type": "Thing",
+            "name": "Resto"
+        },
+        {
+            "@type": "Thing",
+            "name": "Vestígio"
+        },
+        {
+            "@type": "Thing",
+            "name": "Tempo"
+        },
+        {
+            "@type": "Thing",
+            "name": "Repetição"
+        },
+        {
+            "@type": "Thing",
+            "name": "Corpo"
+        },
+        {
+            "@type": "Thing",
+            "name": "Matéria"
+        },
+        {
+            "@type": "Thing",
+            "name": "Gesto"
+        },
+        {
+            "@type": "Thing",
+            "name": "Palavra"
+        },
+        {
+            "@type": "Thing",
+            "name": "Linguagem"
+        },
+        {
+            "@type": "Thing",
+            "name": "Silêncio"
+        },
+        {
+            "@type": "Thing",
+            "name": "Voz"
+        },
+        {
+            "@type": "Thing",
+            "name": "Escrita"
+        },
+        {
+            "@type": "Thing",
+            "name": "Ontologia"
+        },
+        {
+            "@type": "Thing",
+            "name": "Metafísica"
+        },
+        {
+            "@type": "Thing",
+            "name": "Elipse"
+        }
+    ],
+    "sameAs": "https://archive.org/details/51.-vex-os-codex-nigredo-compressed",
+    "encoding": {
+        "@type": "MediaObject",
+        "encodingFormat": "application/pdf",
+        "contentUrl": "https://arsverbi.com.br/assets/books/51.VexOS_Codex_Nigredo.pdf",
+        "sha256": "7843b2ea69f402ac647b76974f1913b6ad0d7987f64d8bfe0ea051a4f54c64ad"
+    }
+}

@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/sem-registro.jsonld",
+  "name": "Sem Registro",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875305",
+  "datePublished": "2026",
+  "numberOfPages": 273,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "Sem Registro: Uma Trilogia para Pensar a Geração Brain Rot, de Augusto La Fere, investiga a erosão da memória, da atenção e dos vínculos sob a saturação de estímulos digitais. Publicada em 2026, a obra reúne três sequências literárias, Sem Memória, Sem Notificação e Sem Sinal, ligadas por um prólogo, dois interlúdios em prosa e um epílogo. Na primeira parte, um sujeito tenta recuperar lembranças da infância e da vida adulta por meio de cenas, objetos e tecnologias sucessivas: cartas, fotografias, fitas, discos, computadores e arquivos. À medida que as lembranças se fragmentam, a escrita abandona a narração mais extensa e se aproxima de registros breves e incompletos. Sem Notificação desloca a experiência para o cotidiano do celular, dos aplicativos, dos vídeos e das mensagens, acompanhando a dispersão da vontade, a espera por respostas e os gestos automáticos que reorganizam o corpo. A linguagem torna-se coloquial, descontínua e progressivamente concisa, mas conserva ocasiões de encontro e de atenção ao mundo material. Em Sem Sinal, a instabilidade das conexões amplia a sensação de desencontro e desorientação; os poemas encolhem até palavras isoladas, abreviações e sequências de emojis, incorporando ao próprio texto as condições de comunicação que examinam. Os interlúdios narram a transição entre esses estados, enquanto o epílogo acompanha a dificuldade física de permanecer diante de uma tela apagada. A estrutura formal da trilogia encena a perda gradual de continuidade perceptiva e linguística, colocando em relação memória, ruído, presença, ausência e a possibilidade de voltar a reconhecer o mundo fora das telas.",
+  "keywords": [
+    "poesia",
+    "trilogia",
+    "memória",
+    "esquecimento",
+    "atenção",
+    "distração",
+    "saturação",
+    "tecnologia",
+    "digital",
+    "internet",
+    "celular",
+    "notificação",
+    "sinal",
+    "conexão",
+    "desconexão",
+    "linguagem",
+    "fragmentação",
+    "abreviação",
+    "emojis",
+    "cotidiano",
+    "tempo",
+    "identidade",
+    "ausência",
+    "presença",
+    "solidão",
+    "silêncio",
+    "ruído",
+    "percepção",
+    "corpo",
+    "permanência"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Solidão"
+    },
+    {
+      "@type": "Thing",
+      "name": "Conhecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Elipse"
+    }
+  ],
+  "sameAs": "https://archive.org/details/37.-sem-registro-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/37.Sem_Registro.pdf",
+    "sha256": "ad2f749894c031c94d352f7e3f50289017a04c8f3fb0ab6675b85fac7503b7d1"
+  }
+}

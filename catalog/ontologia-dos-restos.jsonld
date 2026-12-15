@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/ontologia-dos-restos.jsonld",
+  "name": "Ontologia dos Restos",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875329",
+  "datePublished": "2026",
+  "numberOfPages": 463,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Tratado",
+  "description": "Ontologia dos Restos: Tratado Sobre a Primariedade dos Restos, de Augusto La Fere, apresenta um sistema filosófico dedicado à condição residual do existente. Sua tese central afirma que todo existente no domínio residual D comparece como resto, marcado por heranças, inscrições, suportes e persistência relacional. Organizado em treze partes e quarenta e um capítulos, o tratado inicia pela situação da questão da origem na metafísica e pelo diálogo com Heráclito, Hegel, Whitehead, Derrida, Foucault, Harman, Newton da Costa, Décio Krause e Adonai Sant’Anna. Desenvolve, em seguida, cinco teses: primariedade do resto, indisponibilidade da Origem Forte, estratigrafia do ser, persistência fraca e legibilidade por recorte. Entre seus operadores estão o Acontecimento Extinto, o Momento Zero, o Portador, a Inscrição, a Co-inscrição, a Herança de traço, a Vibração Fraca, a Quase-identidade e o Contínuo residual. A emergência do mundo é examinada pela sedimentação do tempo, pela co-inscrição do espaço e pela intersecção constitutiva da matéria. A obra articula uma lógica da incompletude, incluindo o Índice de Carga Fundante, e formula um método de análise estratigráfica. Sua fenomenologia investiga modalidades de persistência, a Sombra do Primeiro e métricas de legibilidade. As partes finais discutem entropia residual, subjetividade como Dobrado, niilismo afirmativo, responsabilidade ética, pluralidade e divergência, aplicando o método à pedra, ao arquivo, à instituição e ao conceito filosófico. O sistema encerra-se pela síntese doutrinal e pelo limite de autoaplicação, reconhecendo o próprio tratado como inscrição submetida às condições que descreve.",
+  "keywords": [
+    "ontologia",
+    "restos",
+    "filosofia",
+    "tratado",
+    "metafísica",
+    "existência",
+    "primariedade",
+    "origem",
+    "fundamento",
+    "estratigrafia",
+    "herança",
+    "inscrição",
+    "portador",
+    "persistência",
+    "legibilidade",
+    "recorte",
+    "camadas",
+    "sedimentação",
+    "coinscrição",
+    "identidade",
+    "indiscernibilidade",
+    "incompletude",
+    "matéria",
+    "tempo",
+    "espaço",
+    "entropia",
+    "subjetividade",
+    "ética",
+    "paraconsistência",
+    "autoaplicação"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ontologia"
+    },
+    {
+      "@type": "Thing",
+      "name": "Metafísica"
+    },
+    {
+      "@type": "Thing",
+      "name": "Conhecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/41.-ontologia-dos-restos-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/41.Ontologia_dos_Restos.pdf",
+    "sha256": "5f218581f532a62e4d7bdc3f1ba4af43042ce93c4b20597c42b20217c3365f38"
+  }
+}

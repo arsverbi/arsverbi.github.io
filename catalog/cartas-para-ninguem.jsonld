@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/cartas-para-ninguem.jsonld",
+  "name": "Cartas para Ninguém",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875060",
+  "datePublished": "2018",
+  "numberOfPages": 76,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Prosa",
+  "description": "Cartas para Ninguém, de Augusto La Fere, é uma narrativa epistolar composta por vinte e sete cartas sem destinatário, precedidas por uma introdução. Publicada originalmente em 2018 e apresentada nesta edição digital de 2025, a obra acompanha a dissolução de um vínculo amoroso por meio da escrita que persiste depois da partida. A voz narradora registra a casa esvaziada, a separação dos objetos, a mudança de endereço e a continuidade mecânica de gestos que perderam sua antiga correspondência afetiva. Cada carta aproxima o leitor de uma experiência concreta de ausência: a cadeira desocupada, a xícara trincada, os documentos esquecidos, o lençol, o nome íntimo que deixa de ser pronunciado e a rotina de trabalho que prossegue enquanto a identidade se reorganiza. A sequência atravessa o impulso inicial de conservar vestígios, a percepção da recusa de contato, o inventário das perdas e a renúncia à expectativa de retorno. O corpo e os objetos funcionam como arquivos materiais de uma relação encerrada; a linguagem, submetida ao cansaço e à repetição, torna visíveis as dificuldades de nomear aquilo que desaparece. Nos capítulos finais, o envelope sem inscrição, a carta interrompida e a última dobra deslocam o gesto epistolar para seu limite: escrever torna-se uma forma de conferir presença ao que resta, mesmo sem circulação ou resposta. Com prosa introspectiva e progressão fragmentária, o livro investiga memória, solidão, identidade e permanência, articulando silêncio e escrita como marcas de uma experiência afetiva que continua a existir em seus resíduos.",
+  "keywords": [
+    "cartas",
+    "epístola",
+    "escrita",
+    "silêncio",
+    "ausência",
+    "solidão",
+    "separação",
+    "despedida",
+    "memória",
+    "lembrança",
+    "perda",
+    "amor",
+    "afeto",
+    "identidade",
+    "palavra",
+    "linguagem",
+    "corpo",
+    "gesto",
+    "dobra",
+    "papel",
+    "envelope",
+    "objeto",
+    "casa",
+    "morada",
+    "rotina",
+    "vestígio",
+    "repetição",
+    "esquecimento",
+    "permanência",
+    "luto"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Amor"
+    },
+    {
+      "@type": "Thing",
+      "name": "Desejo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Luto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Solidão"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Elipse"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/18.-cartas-para-ninguem-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/18.Cartas_para_Ninguem.pdf",
+    "sha256": "ca4175f0a3e5183f78b127da730dc73abaa911c9a9dfb04594535b21f65f431c"
+  }
+}

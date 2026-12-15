@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+  "name": "Ars Verbi",
+  "url": "https://arsverbi.com.br",
+  "founder": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere"
+  },
+  "description": "A Ars Verbi é o selo editorial de Augusto La Fere, criado para identificar e organizar suas publicações, anteriormente apresentadas sob a indicação “Edição do Autor”. O catálogo reúne as obras sob essa identidade editorial, mantendo a identificação bibliográfica individual de cada publicação.\n\nO selo respeita a autonomia formal de cada publicação e acompanha o ritmo de conclusão dos projetos, sem calendário comercial fixo. Pode contar com colaboradores na revisão, ilustração e diagramação, identificados nos créditos e colofões. A preparação editorial abrange texto, apresentação gráfica e identificação das edições.\n\nA publicação digital predomina. O site https://arsverbi.com.br oferece consulta ao catálogo, sinopses, leitura e download das obras. O Internet Archive amplia sua circulação em repositório externo. Os livros recebem ISBN e adotam as condições de licenciamento indicadas em cada edição, tendo como referência a licença Creative Commons Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional (CC BY-NC-SA 4.0).\n\nA catalogação semântica utiliza registros JSON-LD e o vocabulário Schema.org, acessíveis a mecanismos de busca e agentes de inteligência artificial. As fichas relacionam autoria, editora, idioma, ISBN, ano, descrição analítica, temas e arquivos digitais, incluindo dados de integridade. Identificadores persistentes conectam as obras aos registros do autor e do selo.\n\nA manutenção do acervo inclui exemplares disponíveis, arquivos digitais e histórico das versões publicadas. Essa documentação permite acompanhar alterações nas edições e reconhecer as contribuições registradas nos respectivos créditos.",
+  "knowsAbout": [
+    "Edição literária",
+    "Publicação autoral",
+    "Poesia",
+    "Ficção",
+    "Ensaio",
+    "Filosofia",
+    "Dramaturgia",
+    "Publicação digital",
+    "Catalogação bibliográfica",
+    "Preservação digital",
+    "Metadados semânticos"
+  ],
+  "publishingPrinciples": {
+    "@type": "CreativeWork",
+    "name": "Transparência e privacidade",
+    "text": "A Ars Verbi acompanha a circulação de seu acervo por contagens agregadas e anônimas de consultas, sem cadastro de leitores ou perfilamento. A infraestrutura de hospedagem pode manter registros técnicos transitórios para operação e segurança."
+  }
+}

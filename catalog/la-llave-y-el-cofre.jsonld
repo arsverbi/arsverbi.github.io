@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/la-llave-y-el-cofre.jsonld",
+  "name": "La Llave y el Cofre",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "es-AR",
+  "isbn": "9786598875282",
+  "datePublished": "2026",
+  "numberOfPages": 116,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Prosa",
+  "description": "La Llave y el Cofre, de Augusto La Fere, es una narración en prosa poética que desarrolla libremente el cuento La llave de oro, recogido por los hermanos Grimm. En un campo cubierto de nieve, un muchachito sale de su casa con un trineo y un hacha para juntar leña. El invierno impone al cuerpo una necesidad inmediata: conseguir fuego, recuperar calor y emprender el regreso. La narración sigue con precisión material la recolección de ramas, el peso creciente de la carga, la rigidez de los dedos y el esfuerzo de abrir en la tierra helada un lugar para una fogata. Mientras prepara ese pequeño refugio, el niño descubre una llave de oro enterrada. El hallazgo desplaza lentamente su atención: la posibilidad de una cerradura, de una caja y de un contenido desconocido sustituye la urgencia de encender las astillas ya dispuestas. La búsqueda se prolonga y transforma el suelo preparado para el fuego en una excavación cada vez más amplia. Finalmente aparece un pequeño cofre de hierro, cuya cerradura corresponde a la llave. La curiosidad, el deseo y la expectativa alcanzan su punto máximo cuando el niño consigue introducirla y aflojar apenas la tapa. Pero el frío, acumulado durante la demora, ha reducido la sensibilidad y la fuerza de sus manos. El desenlace concentra la tensión entre promesa y necesidad en una apertura inconclusa. A lo largo de nueve capítulos, la nieve, la madera, el hierro, el oro y la respiración construyen una reflexión sobre la espera, la elección, la finitud corporal y el costo de perseguir aquello que permanece oculto. La prosa pausada y reiterativa convierte cada gesto en una medida de la duración y del desgaste.",
+  "keywords": [
+    "prosa",
+    "fábula",
+    "adaptación",
+    "Grimm",
+    "llave",
+    "cofre",
+    "oro",
+    "hierro",
+    "nieve",
+    "invierno",
+    "frío",
+    "niño",
+    "trineo",
+    "hacha",
+    "leña",
+    "fuego",
+    "tierra",
+    "hallazgo",
+    "búsqueda",
+    "secreto",
+    "misterio",
+    "espera",
+    "deseo",
+    "curiosidad",
+    "promesa",
+    "demora",
+    "necesidad",
+    "cuerpo",
+    "agotamiento",
+    "umbral"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Desejo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Solidão"
+    },
+    {
+      "@type": "Thing",
+      "name": "Conhecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/39.-la-llave-y-el-cofre-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/39.La_Llave_y_el_Cofre.pdf",
+    "sha256": "36c3059caad30494c95cb36f69964307a86632dc3a7603b4ae10ce4d3caed64a"
+  }
+}

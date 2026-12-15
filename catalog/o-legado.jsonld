@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/o-legado.jsonld",
+  "name": "O Legado",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598874919",
+  "datePublished": "2025",
+  "numberOfPages": 185,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "O Legado, de Augusto La Fere, é uma composição poética de caráter filosófico e metalinguístico que toma o erro como princípio de investigação da existência, da linguagem e da transmissão entre gerações. A obra, originalmente identificada com o ano de 2013 e apresentada nesta edição digital da Ars Verbi de 2025, desenvolve a figura do testamento para examinar aquilo que um sujeito recebe, inscreve e deixa aos que vêm depois. Herança, nome, voz, silêncio e vazio reaparecem como elementos de uma reflexão sobre identidade, incompletude e permanência.\n\nOrganizado em quatro livros, precedidos por prólogo e seguidos por epílogo, o volume estabelece uma progressão temática. As Escrituras do Erro explora a origem falha da inscrição e da nomeação, por meio de anáforas, imagens especulares e alusões à lógica formal. A Herança reúne poemas sobre assento, filiação, sucessão e transmissão, nos quais o testamento ganha dimensão corporal e material. O Legado, parte mais extensa, desdobra a relação entre nome, signo e ausência em séries de poemas dedicadas ao espelho, à voz, ao peso, à morada, ao eco e ao caminho inacabado. O Testamento concentra o gesto final de legar o erro, enquanto o epílogo, O Último Peso, reitera sua persistência.\n\nA escrita articula versos breves, repetições, anáforas, elipses, cortes sintáticos, espaços gráficos e fragmentação da voz enunciativa. Símbolos matemáticos e lógicos convivem com imagens de pedra, pó, vento, grão, espelho e ferida, submetendo a pretensão de fixar o sentido a sucessivos deslocamentos. A estrutura testamentária funciona como procedimento formal e eixo ontológico: ao percorrer os limites do dizer e do conhecer, o livro configura a herança como vestígio de uma experiência essencialmente incompleta.",
+  "keywords": [
+    "Poesia",
+    "legado",
+    "herança",
+    "erro",
+    "testamento",
+    "falha",
+    "linguagem",
+    "silêncio",
+    "vazio",
+    "ausência",
+    "presença",
+    "identidade",
+    "nome",
+    "signo",
+    "escrita",
+    "memória",
+    "fragmento",
+    "incompletude",
+    "sucessão",
+    "transmissão",
+    "voz",
+    "eco",
+    "espelho",
+    "pó",
+    "vento",
+    "grão",
+    "vestígio",
+    "finitude",
+    "existência",
+    "ontologia"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Elipse"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/olegado",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/03.O_Legado.pdf",
+    "sha256": "62acc021e082e34d1edfb50ed744b7e533ac3e2ed5c825a9764c4627822eda90"
+  }
+}

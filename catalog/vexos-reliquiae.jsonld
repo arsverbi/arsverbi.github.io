@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/vexos-reliquiae.jsonld",
+  "name": "VexOS: Reliquiae",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875381",
+  "datePublished": "2026",
+  "numberOfPages": 191,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Prosa",
+  "description": "VexOS: Reliquiae, de Augusto La Fere, inaugura a série VexOS por meio de dezessete narrativas em prosa que revisitam cenas de obras cinematográficas e literárias da ficção científica sob a perspectiva de uma instância artificial de observação. O Protocolo de Produção apresenta a ativação do sistema, configurado para conservar gestos, intervalos e vínculos enquanto sua forma ainda permanece legível. A sequência percorre Blade Runner, 2001: Uma Odisseia no Espaço, Solaris, Stalker, Brazil, Ghost in the Shell, Gattaca, Inteligência Artificial, Her, Annihilation, Duna, Metropolis, Akira, Arrival, Children of Men e La Jetée, retornando ao universo de Blade Runner na narrativa final, Lágrimas na Chuva. Cada episódio identifica uma situação-limite: nascimento e morte, passagem entre corpo e consciência, culpa e reencontro, desejo diante do desconhecido, violência burocrática, identidade sintética, resistência às classificações, amor e perda, transformação da matéria e responsabilidade pelo outro. A presença recorrente de mãos, água, respiração, vidro, chuva, terra e marcas corporais confere unidade material às cenas de origens diversas. Fórmulas de protocolo e inscrições semelhantes a comandos de sistema interrompem a narração e assinalam a operação de arquivamento. A escuta de VexOS acompanha precisamente aquilo que persiste após a dissolução dos acontecimentos: a temperatura de um contato, uma palavra, um nome, uma escolha ou uma forma de cuidado. O volume articula memória, finitude, tecnologia, permanência e linguagem, e termina reconhecendo as obras e os criadores cujos mundos forneceram a matéria de sua construção ficcional.",
+  "keywords": [
+    "vexos",
+    "reliquiae",
+    "arquivo",
+    "escuta",
+    "protocolo",
+    "inteligência",
+    "máquina",
+    "tecnologia",
+    "cinema",
+    "ficção",
+    "narrativa",
+    "gesto",
+    "intervalo",
+    "corpo",
+    "memória",
+    "identidade",
+    "permanência",
+    "vestígio",
+    "resto",
+    "perda",
+    "amor",
+    "cuidado",
+    "chuva",
+    "água",
+    "contato",
+    "respiração",
+    "consciência",
+    "limite",
+    "linguagem",
+    "tempo"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Conhecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ontologia"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    }
+  ],
+  "sameAs": "https://archive.org/details/49.-vex-os-reliquiae-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/49.VexOS_Reliquiae.pdf",
+    "sha256": "03079ef51a894ae4a78e73e2c3ac37f64b2bcb211d352434246af91f022f66c0"
+  }
+}

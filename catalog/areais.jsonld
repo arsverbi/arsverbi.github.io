@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/areais.jsonld",
+  "name": "Areais",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598874995",
+  "datePublished": "2025",
+  "numberOfPages": 69,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "Areais, de Augusto La Fere, é uma obra poética publicada originalmente em 2021 e apresentada em edição digital pela Ars Verbi em 2025. Organizado em cinco partes, entre prólogo e epílogo, o livro toma a areia, o deserto e o movimento do vento como matéria de uma reflexão sobre a transitoriedade, a memória, a linguagem e as formas provisórias de habitar o mundo. A imagem do grão aproxima escalas distintas de tempo: o desgaste de montanhas, a sobrevivência de vestígios e a duração breve do passo humano.\n\nEm Da Areia e do Vento, as dunas e as pegadas apresentam a paisagem como superfície continuamente escrita e desfeita. Da Memória do Grão transforma conchas, ossos, cerâmica e camadas de sedimentos em registros materiais de existências e acontecimentos. Do Habitar e do Limiar examina o abrigo, a travessia e a possibilidade de reconhecer morada em espaços sem limites estáveis. Do Silêncio e do Nome aproxima a experiência do deserto dos limites da nomeação, da escuta e da linguagem. Em Do Rito e do Gesto, ações simples, como esvaziar os sapatos, traçar um círculo, depositar uma pena e oferecer água, adquirem uma dimensão ritual fundada na atenção à matéria e à passagem do tempo.\n\nOs cinquenta poemas numerados alternam composições muito breves e peças mais extensas, mantendo uma dicção concentrada e recorrências de areia, vento, luz, água, pedra e silêncio. O prólogo Nos Areais introduz imagens geológicas, orgânicas e costeiras, enquanto o epílogo A Devoção ao Vazio recolhe o movimento de partida e retorno. A organização em ciclos, a repetição de motivos e o uso de imagens sensoriais articulam uma poética do vestígio: aquilo que o vento apaga continua a produzir relações entre corpo, espaço, gesto e memória.",
+  "keywords": [
+    "poesia",
+    "areia",
+    "areais",
+    "deserto",
+    "duna",
+    "vento",
+    "grão",
+    "tempo",
+    "memória",
+    "vestígio",
+    "silêncio",
+    "nome",
+    "linguagem",
+    "gesto",
+    "rito",
+    "habitar",
+    "limiar",
+    "travessia",
+    "efemeridade",
+    "permanência",
+    "ausência",
+    "presença",
+    "matéria",
+    "erosão",
+    "paisagem",
+    "horizonte",
+    "água",
+    "pedra",
+    "concha",
+    "retorno"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Elipse"
+    }
+  ],
+  "sameAs": "https://archive.org/details/12.-areais-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/12.Areais.pdf",
+    "sha256": "4a4b98cda4ece6697e8e9cd4eff3bacc68da1c107d4893db1b0644a799ca233f"
+  }
+}

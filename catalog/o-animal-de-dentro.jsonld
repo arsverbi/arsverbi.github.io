@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/o-animal-de-dentro.jsonld",
+  "name": "O Animal de Dentro",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875190",
+  "datePublished": "2026",
+  "numberOfPages": 132,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Prosa",
+  "description": "O Animal de Dentro é uma novela sobre o trabalho precário, o desgaste físico e as formas silenciosas de convivência entre trabalhadores submetidos à repetição dos turnos. A narrativa acompanha Marcos, Denise e Oscar, cujos percursos cotidianos convergem em um galpão de produção e movimentação de cargas. Trajetos de ônibus, ferramentas, caixas, planilhas, refeições e intervalos compõem um tempo medido pelo esforço dos corpos. A prosa extensa e encadeada registra movimentos mínimos, fadiga, posturas e alterações quase imperceptíveis na rotina, enquanto os três constroem uma solidariedade prática, expressa na partilha de água, no cuidado com o peso e na sincronização dos gestos. A chegada de um quarto trabalhador, mantido sem nome, introduz um descompasso nesse funcionamento coletivo. Sua reflexão sobre o sentido do trabalho, a pobreza, a moradia ameaçada e a própria invisibilidade expõe a dificuldade de pertencer a um sistema que reconhece funções antes de pessoas. Em paralelo, Ketlyn, filha de Denise, desenha os corpos que observa e guarda os papéis como testemunhos daquilo que o cotidiano deixa sem registro. A dimensão material da existência surge nos joelhos, nas mãos feridas, nos ombros inclinados e nos objetos gastos, mas também nos pequenos atos de amparo. O título remete à inteligência corporal formada pela necessidade, pelos hábitos e pela persistência. A composição privilegia a duração acumulada e a recorrência dos movimentos, fazendo da linguagem uma experiência do turno e de sua pressão sobre a identidade, a memória e a possibilidade de continuar.",
+  "keywords": [
+    "novela",
+    "prosa",
+    "trabalho",
+    "precariedade",
+    "operários",
+    "galpão",
+    "corpo",
+    "fadiga",
+    "repetição",
+    "rotina",
+    "turno",
+    "solidariedade",
+    "silêncio",
+    "memória",
+    "gesto",
+    "sobrevivência",
+    "invisibilidade",
+    "pobreza",
+    "moradia",
+    "pertencimento",
+    "identidade",
+    "infância",
+    "desenho",
+    "testemunho",
+    "cuidado",
+    "exclusão",
+    "desgaste",
+    "matéria",
+    "permanência",
+    "linguagem"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Solidão"
+    },
+    {
+      "@type": "Thing",
+      "name": "Conhecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Elipse"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    }
+  ],
+  "sameAs": "https://archive.org/details/30.-o-animal-de-dentro-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/30.O_Animal_de_Dentro.pdf",
+    "sha256": "ef44e8f9bf32ab3a6d0aaf2bbf9b1a29ef5c6c687bf134adf4375cc5c5d1010b"
+  }
+}

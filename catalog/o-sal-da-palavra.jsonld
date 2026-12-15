@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/o-sal-da-palavra.jsonld",
+  "name": "O Sal da Palavra",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598874988",
+  "datePublished": "2025",
+  "numberOfPages": 154,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "O Sal da Palavra, de Augusto La Fere, é um livro-poema de composição sequencial e vocabulário material, publicado originalmente em 2016 e apresentado em edição digital da Ars Verbi em 2025. O sal, a terra, a pedra e o trabalho da lavra articulam uma investigação poética sobre a formação da palavra, a inscrição do gesto no corpo e a persistência daquilo que resiste ao desgaste. A obra aproxima a escrita do esforço físico de escavar: a linguagem nasce do atrito, recebe a marca da ferida e conserva vestígios da experiência.\n\nO percurso organiza-se entre Invocatio e Depositio, atravessando nove movimentos: Lavra, Ferida, Aliança, Fome, Vigília, Sede, Falha, Rito e Resto. Em Lavra, a repetição do trabalho sobre a terra estabelece o vínculo entre corpo, matéria e verbo. Ferida acompanha a transformação da dor em escuta e cuidado, enquanto Aliança examina a construção de um vínculo pela presença compartilhada e por gestos mínimos. Fome introduz a insuficiência da palavra diante da necessidade de sentido; Vigília desloca a atenção para a continuidade da escuta; e Sede encena a aridez da fala por imagens da boca, da água e do sal. Falha registra o esgotamento do instrumento e a perda de precisão do gesto. Rito acompanha a repetição que subsiste depois da crença, e Resto recolhe as marcas deixadas no corpo, na voz e no chão.\n\nA composição combina poemas numerados, interstícios e vestígios breves, com paralelismos, retomadas vocabulares, frases curtas e pausas que modulam a leitura. A enxada, o sulco, a mão, o copo, a cinza e a palavra reaparecem como elementos de continuidade entre os movimentos. A dicção contida e a organização quase ritual articulam uma reflexão sobre presença, sofrimento, cuidado e permanência, conduzindo da abertura da terra à deposição final do que foi vivido e dito.",
+  "keywords": [
+    "Poesia",
+    "sal",
+    "palavra",
+    "lavra",
+    "ferida",
+    "aliança",
+    "fome",
+    "vigília",
+    "sede",
+    "falha",
+    "rito",
+    "resto",
+    "corpo",
+    "gesto",
+    "terra",
+    "pedra",
+    "enxada",
+    "sulco",
+    "matéria",
+    "linguagem",
+    "silêncio",
+    "escuta",
+    "cuidado",
+    "memória",
+    "presença",
+    "permanência",
+    "repetição",
+    "desgaste",
+    "vestígio",
+    "cinza"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Elipse"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/07.-2016-o-sal-da-palavra-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/07.O_Sal_da_Palavra.pdf",
+    "sha256": "7f750db485c9f282babd0b6e10f293e1215b89207076c40db557b66bfaeaafa3"
+  }
+}

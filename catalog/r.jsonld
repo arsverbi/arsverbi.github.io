@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/r.jsonld",
+  "name": "R",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598874957",
+  "datePublished": "2025",
+  "numberOfPages": 66,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "R, de Augusto La Fere, é um livro de poesia composto por cinquenta poemas distribuídos em cinco ciclos de dez textos cada. A obra, identificada nos créditos com o ano de 2014 e publicada nesta edição digital pela Ars Verbi em 2025, acompanha a experiência de um afeto silencioso, desde a observação inicial e a expectativa de aproximação até a recusa, a desilusão e a permanência da lembrança. O título de uma única letra concentra a identidade da pessoa evocada, explicitada apenas no poema final, Ronize. A progressão dos ciclos oferece ao conjunto uma continuidade temporal e afetiva, construída por episódios mínimos, objetos cotidianos e gestos interrompidos.\n\nEm A Primeira Luz, portas, janelas, chá, flores, roupas e pequenos encontros registram o surgimento de uma atenção amorosa ainda contida. O Silêncio que Diz acompanha bilhetes, esperas, sinais de distanciamento e respostas ausentes, em cenas nas quais a comunicação se realiza por pausas e recusas discretas. O Espelho Partido introduz a percepção da ruptura e transforma vestígios materiais, reflexos e deslocamentos em indícios da perda. O Jardim em Ruínas observa os espaços e objetos que sobrevivem à relação, como bancos, paredes, azulejos, perfumes e papéis guardados. O Poço e o Céu desloca o percurso para a interiorização da experiência, a autonomia do sujeito e a aceitação da memória, culminando na enunciação do nome preservado ao longo do livro.\n\nA linguagem adota versos livres, dicção concisa e imagens concretas, frequentemente organizadas em pequenas cenas com inflexão reflexiva ao final. A recorrência de portas, espelhos, jardins, relógios, cartas e elementos domésticos transforma detalhes materiais em suportes de ausência e recordação. A segunda pessoa sustenta a interlocução com a figura amada, enquanto a contenção emocional e a repetição de gestos estabelecem a unidade formal da coletânea. O livro investiga a dignidade da espera, os limites da reciprocidade e as formas pelas quais o afeto persiste depois de cessada a possibilidade de encontro.",
+  "keywords": [
+    "Poesia",
+    "Ronize",
+    "amor",
+    "afeto",
+    "silêncio",
+    "espera",
+    "ausência",
+    "memória",
+    "desejo",
+    "recusa",
+    "perda",
+    "desilusão",
+    "lembrança",
+    "cotidiano",
+    "gesto",
+    "vestígio",
+    "retrato",
+    "espelho",
+    "jardim",
+    "porta",
+    "carta",
+    "relógio",
+    "ruína",
+    "saudade",
+    "intimidade",
+    "solidão",
+    "permanência",
+    "nome",
+    "distância",
+    "fidelidade"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Amor"
+    },
+    {
+      "@type": "Thing",
+      "name": "Desejo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Luto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Solidão"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Elipse"
+    }
+  ],
+  "sameAs": "https://archive.org/details/r-ed_20250919",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/04.R.pdf",
+    "sha256": "2e202d7fc73c74ba1b1128c4dc3f707dd920187f589f0801de7734712471b934"
+  }
+}

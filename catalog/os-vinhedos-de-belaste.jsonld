@@ -1,0 +1,133 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "@id": "https://arsverbi.com.br/catalog/os-vinhedos-de-belaste.jsonld",
+    "name": "Os Vinhedos de Belaste",
+    "author": {
+        "@type": "Person",
+        "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+        "name": "Augusto La Fere",
+        "sameAs": "https://isni.org/isni/0000000530552890"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+        "name": "Ars Verbi",
+        "url": "https://arsverbi.com.br"
+    },
+    "inLanguage": "pt-BR",
+    "isbn": "9786598874902",
+    "datePublished": "2011",
+    "numberOfPages": 83,
+    "bookFormat": "https://schema.org/EBook",
+    "genre": "Poesia",
+    "description": "Os Vinhedos de Belaste, de Augusto La Fere, é uma coletânea poética organizada em seis movimentos denominados Vindimas, nos quais o vinho, a fermentação e a paisagem dos vinhedos constituem uma matriz simbólica para investigar a existência humana, a memória, o amor, a ausência e os limites do pensamento. Belaste, território imaginário, representa o espaço de transformação da experiência em linguagem, articulando imagens de sangue, silêncio, tempo e criação.\n\nA primeira Vindima estabelece relações entre vinho, palavra, desejo e espiritualidade. A segunda explora a ausência, a angústia e a instabilidade dos vínculos afetivos. A terceira desenvolve figuras arquetípicas, máscaras e representações da identidade, aproximando erotismo, solidão e fragmentação. A quarta investiga questões filosóficas e metafísicas relacionadas à onisciência, à onipresença, à onipotência, à fé e às aparências. A quinta concentra-se na dor, no desalento, no esgotamento e nas possibilidades de aprendizagem e superação. A sexta articula imagens de pedras, astros e labirintos para examinar o destino, a liberdade, a memória e a experiência do infinito.\n\nA obra combina lirismo, reflexão existencial, referências mitológicas, expressões latinas e experimentação formal. Seus poemas apresentam extensões variadas, alternando concisão epigramática e construções líricas mais desenvolvidas. A recorrência de elementos como vinho, videiras, estrelas, sombras e silêncio estabelece conexões entre os movimentos, conferindo unidade simbólica à coletânea.",
+    "keywords": [
+        "Poesia",
+        "Belaste",
+        "vindima",
+        "vinho",
+        "vinhedo",
+        "fermentação",
+        "memória",
+        "ausência",
+        "silêncio",
+        "amor",
+        "desejo",
+        "identidade",
+        "existência",
+        "metafísica",
+        "espiritualidade",
+        "mitologia",
+        "arquétipos",
+        "sofrimento",
+        "liberdade",
+        "transcendência"
+    ],
+    "about": [
+        {
+            "@type": "Thing",
+            "name": "Existência"
+        },
+        {
+            "@type": "Thing",
+            "name": "Permanência"
+        },
+        {
+            "@type": "Thing",
+            "name": "Ausência"
+        },
+        {
+            "@type": "Thing",
+            "name": "Presença"
+        },
+        {
+            "@type": "Thing",
+            "name": "Identidade"
+        },
+        {
+            "@type": "Thing",
+            "name": "Memória"
+        },
+        {
+            "@type": "Thing",
+            "name": "Esquecimento"
+        },
+        {
+            "@type": "Thing",
+            "name": "Corpo"
+        },
+        {
+            "@type": "Thing",
+            "name": "Matéria"
+        },
+        {
+            "@type": "Thing",
+            "name": "Superfície"
+        },
+        {
+            "@type": "Thing",
+            "name": "Silêncio"
+        },
+        {
+            "@type": "Thing",
+            "name": "Voz"
+        },
+        {
+            "@type": "Thing",
+            "name": "Amor"
+        },
+        {
+            "@type": "Thing",
+            "name": "Desejo"
+        },
+        {
+            "@type": "Thing",
+            "name": "Perda"
+        },
+        {
+            "@type": "Thing",
+            "name": "Luto"
+        },
+        {
+            "@type": "Thing",
+            "name": "Solidão"
+        },
+        {
+            "@type": "Place",
+            "name": "Belaste",
+            "description": "Território poético imaginário"
+        },
+        {
+            "@type": "Thing",
+            "name": "Vindima"
+        }
+    ],
+    "sameAs": "https://archive.org/details/20250912.-os-vinhedos-de-belaste",
+    "encoding": {
+        "@type": "MediaObject",
+        "encodingFormat": "application/pdf",
+        "contentUrl": "https://arsverbi.com.br/assets/books/01.Os_Vinhedos_de_Belaste.pdf",
+        "sha256": "9e5258ec45a14d62d2b6085c784693cac8071fad4c2e632bb036f25e2fcea36a"
+    }
+}

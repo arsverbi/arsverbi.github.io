@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/o-que-permanece.jsonld",
+  "name": "O Que Permanece",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598874933",
+  "datePublished": "2025",
+  "numberOfPages": 93,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "O Que Permanece, de Augusto La Fere, é uma obra poética de composição litúrgica que reúne três movimentos complementares: Cântico do Interdito, Litania do Peso e Salmo do Resto. Publicada originalmente em 2015 e apresentada nesta edição digital da Ars Verbi, de 2025, a trilogia investiga a persistência de gestos interrompidos, a materialidade da ausência e a sobrevivência dos vestígios após o desaparecimento de sua função. A obra utiliza formas associadas ao rito, como invocação, estação, litania e salmo, para organizar uma meditação sobre o corpo, a linguagem, o tempo e a permanência.\n\nEm Cântico do Interdito, uma invocação inicial, sete estações e um cântico invertido acompanham experiências de nomeação frustrada, fala interrompida, inscrição incompleta, corpo abandonado e travessia suspensa. Litania do Peso reúne trinta e três fragmentos distribuídos pelas seções Peso da Matéria, Peso do Gesto e Peso do Tempo, nas quais cadeiras, panos, utensílios, marcas e movimentos habituais conservam indícios de presenças ausentes. Salmo do Resto apresenta trinta salmos dedicados a objetos e fenômenos cotidianos, entre eles dobras de tecido, ruídos, chaves, espelhos, cinzas, relógios e vozes, convertidos em testemunhos materiais daquilo que perdura.\n\nA construção formal explora paralelismos, anáforas, enumerações, repetições e pausas, em uma dicção cerimonial e contida. A articulação de imagens domésticas e símbolos litúrgicos aproxima o cuidado, o desgaste, a memória e o silêncio, enquanto os procedimentos de recorrência criam continuidade entre as três partes. O percurso desloca o foco da impossibilidade de completar um gesto para a constatação de suas marcas residuais, propondo a permanência como experiência material, temporal e afetiva. As ilustrações de Renata Soriani acompanham os três movimentos e reforçam a centralidade visual da mão, da cadeira e do pano.",
+  "keywords": [
+    "Poesia",
+    "liturgia",
+    "cântico",
+    "litania",
+    "salmo",
+    "interdito",
+    "peso",
+    "resto",
+    "permanência",
+    "ausência",
+    "presença",
+    "gesto",
+    "corpo",
+    "matéria",
+    "memória",
+    "silêncio",
+    "voz",
+    "nome",
+    "linguagem",
+    "vestígio",
+    "marca",
+    "dobra",
+    "tempo",
+    "rito",
+    "altar",
+    "pedra",
+    "pano",
+    "cadeira",
+    "cuidado",
+    "repetição"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Elipse"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/06.-2015-o-que-permanece-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/06.O_Que_Permanece.pdf",
+    "sha256": "7168a6b88b988938eb0b0f944876127cb6a5223f6a3009805c60f894ba2bbc78"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/silencio-alto.jsonld",
+  "name": "Silêncio Alto",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786501555133",
+  "datePublished": "2025",
+  "numberOfPages": 242,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Prosa",
+  "description": "Silêncio Alto, de Augusto La Fere, é o primeiro volume da série homônima e apresenta, em vinte e dois capítulos, uma narrativa de prosa poética sobre a formação institucional de um homem e a progressiva expropriação de sua voz. A Cidadela organiza corpos, gestos e palavras por meio de protocolos, treinamento, repetição e doutrinas de obediência que convertem a antecipação do comando em critério de pertencimento. O protagonista passa da condição de recém-chegado à de agente selado, capaz de transmitir a outros a disciplina que o constituiu. Ao atuar nas ruas, encontra a exigência pública de força e punição, enquanto a violência burocraticamente legitimada deixa marcas que os relatórios oficiais são incapazes de registrar. O caderno pessoal surge como tentativa de recuperar a experiência em primeira pessoa, embora a linguagem administrativa continue a invadir as frases e até suas rasuras. O percurso aprofunda os mecanismos de circulação de favores, substituição de pessoas, cumplicidade silenciosa e apagamento de nomes. A recusa de executar uma ordem sem fundamento desencadeia o isolamento funcional do narrador, cuja permanência se torna uma forma de invisibilidade institucional. A mudança gradual da terceira para a primeira pessoa acompanha a recuperação problemática da responsabilidade pelos gestos praticados, omitidos e testemunhados. Nos capítulos finais, a substituição do protagonista e a continuidade da violência revelam a autonomia da engrenagem coletiva. O encerramento reivindica um silêncio escolhido, e um memorando interno atribui ao caderno recolhido circulação restrita, reinscrevendo o testemunho na linguagem da própria Cidadela.",
+  "keywords": [
+    "cidadela",
+    "instituição",
+    "obediência",
+    "disciplina",
+    "doutrina",
+    "silêncio",
+    "voz",
+    "identidade",
+    "memória",
+    "corpo",
+    "gesto",
+    "treinamento",
+    "comando",
+    "protocolo",
+    "violência",
+    "justiça",
+    "farda",
+    "vigilância",
+    "repetição",
+    "controle",
+    "escrita",
+    "caderno",
+    "relatório",
+    "burocracia",
+    "cumplicidade",
+    "recusa",
+    "exclusão",
+    "substituição",
+    "testemunho",
+    "responsabilidade"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Solidão"
+    },
+    {
+      "@type": "Thing",
+      "name": "Conhecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    }
+  ],
+  "sameAs": "https://archive.org/details/43.-silencio-alto-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/43.Silencio_Alto.pdf",
+    "sha256": "c10efd3018860a43bce2cb4fb687dafa6b22c864c855618f41bb763fd8aab6de"
+  }
+}

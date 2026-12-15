@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/sacred-forms.jsonld",
+  "name": "Sacred Forms",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "en-us",
+  "isbn": "9786598875008",
+  "datePublished": "2025",
+  "numberOfPages": 254,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "Sacred Forms, by Augusto La Fere, is an English-language collection of 240 poems that reconfigures five traditional verse forms through the author's Poetics of the Embodied Gesture. Originally copyrighted in 2020 and issued digitally by Ars Verbi in 2025, the work treats rhythm, breath, naming, repetition, and closure as bodily acts. Its extensive preamble sets out principles of minimality, tactile anchoring, somatic prosody, and radical polysemy, alongside technical constraints for each cycle and procedures for oral and acoustic testing.\n\nPart I, Micro-Canticles, transforms sixty limericks into compact meditations on origin, mortality, memory, silence, fracture, waiting, encounter, exile, prayer, descent, light, and closure. Part II, Portraits, recasts forty clerihews as concentrated figures drawn from daily labor, literary memory, mythology, and anonymous presences. Part III, Rhythmic Seals, employs thirty double dactyls to give creation, death, recollection, displacement, prayer, and illumination a forceful recurring cadence. Part IV, Choruses, reshapes fifty nursery rhymes into collective utterances concerned with earth, night, travail, hope, and the people. Part V, Sentences of Light, closes the sequence with sixty self-contained heroic couplets that distill ethical and existential reflections.\n\nAcross these forms, recurrent images of hands, stone, breath, ashes, thresholds, and light connect bodily vulnerability with endurance and communal memory. The movement from individual spark to portrait, seal, chorus, and couplet gives formal continuity to the collection. Its prologue, epilogue, and postlude frame the poems as gestures carried beyond the written page by reading, speech, and attentive listening.",
+  "keywords": [
+    "poetry",
+    "gesture",
+    "embodiment",
+    "prosody",
+    "rhythm",
+    "breath",
+    "meter",
+    "rhyme",
+    "cadence",
+    "repetition",
+    "silence",
+    "language",
+    "naming",
+    "memory",
+    "mortality",
+    "fracture",
+    "exile",
+    "prayer",
+    "light",
+    "stone",
+    "body",
+    "voice",
+    "ritual",
+    "chorus",
+    "portrait",
+    "limerick",
+    "clerihew",
+    "dactyl",
+    "couplet",
+    "polysemy"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ontologia"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Elipse"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Condensação"
+    }
+  ],
+  "sameAs": "https://archive.org/details/11.-sacred-forms-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/11.Sacred_Forms.pdf",
+    "sha256": "eb66069ce3600f5b3a55d83fcbed193f914e3b186f79fd5bce9bcb137b323fd5"
+  }
+}

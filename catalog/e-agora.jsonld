@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/e-agora.jsonld",
+  "name": "e agora?",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875237",
+  "datePublished": "2019",
+  "numberOfPages": 79,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Poesia",
+  "description": "e agora? é um livro de poesia que acompanha a duração de dias vividos no interior de um apartamento, sob o peso da solidão, da repetição e de uma pergunta que retorna a cada tentativa de movimento. Publicada originalmente em 2019 e apresentada em edição digital de 2026, a obra reúne sessenta e quatro poemas titulados, prólogo e epílogo, articulados por passagens de transição. O percurso começa no despertar, quando o corpo encontra dificuldade para levantar e o celular, o relógio, o travesseiro e a televisão organizam a percepção de um mundo exterior distante. Na cozinha, a chaleira, o leite em pó, o pão e o café que esfria registram necessidades elementares e a passagem de horas sem acontecimento. A busca por entretenimento nas plataformas de streaming prolonga a espera, enquanto o controle remoto oferece sucessivas histórias abandonadas. A sequência dedicada à escrita desloca o isolamento para a tela do computador: arquivos inacabados, personagens mudos, erros de digitação e rascunhos expõem a tensão entre criação, memória e esgotamento. O retorno à cama, o sono inquieto e os despertares cansados completam um circuito de gestos reiterados. Nos poemas finais, a visita quinzenal de uma trabalhadora doméstica introduz uma voz humana, uma troca limitada pelo trabalho e a experiência posterior de sua ausência. O epílogo transforma a pergunta do título em ritmo da própria rotina. Por meio de imagens domésticas, versos concisos e recorrências, a obra examina a relação entre linguagem, corpo, tempo, pertencimento e a permanência de uma existência recolhida.",
+  "keywords": [
+    "poesia",
+    "solidão",
+    "apartamento",
+    "rotina",
+    "repetição",
+    "tempo",
+    "espera",
+    "silêncio",
+    "corpo",
+    "cansaço",
+    "despertar",
+    "sono",
+    "cama",
+    "travesseiro",
+    "cozinha",
+    "café",
+    "chaleira",
+    "celular",
+    "televisão",
+    "streaming",
+    "computador",
+    "escrita",
+    "rascunho",
+    "memória",
+    "isolamento",
+    "ausência",
+    "voz",
+    "visita",
+    "cotidiano",
+    "permanência"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Solidão"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Conhecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    }
+  ],
+  "sameAs": "https://archive.org/details/32.-e-agora-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/32.E_Agora.pdf",
+    "sha256": "eb0af6bd31a14929b8cef8c10fb5f0ab8f18db1a2b3259b3771b4f011e9838c8"
+  }
+}

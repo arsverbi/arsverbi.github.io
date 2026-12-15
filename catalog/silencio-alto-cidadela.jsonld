@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://arsverbi.com.br/catalog/silencio-alto-cidadela.jsonld",
+  "name": "Silêncio Alto: Cidadela",
+  "author": {
+    "@type": "Person",
+    "@id": "https://arsverbi.com.br/catalog/autor.jsonld",
+    "name": "Augusto La Fere",
+    "sameAs": "https://isni.org/isni/0000000530552890"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://arsverbi.com.br/catalog/editora.jsonld",
+    "name": "Ars Verbi",
+    "url": "https://arsverbi.com.br"
+  },
+  "inLanguage": "pt-BR",
+  "isbn": "9786598875312",
+  "datePublished": "2026",
+  "numberOfPages": 131,
+  "bookFormat": "https://schema.org/EBook",
+  "genre": "Prosa",
+  "description": "Silêncio Alto: Cidadela, de Augusto La Fere, integra o segmento Codex e Sistemas do universo Silêncio Alto e apresenta a arquitetura administrativa, normativa e doutrinal da Cidadela por meio de documentos ficcionais. A composição assume a linguagem de expediente institucional: memorando de encaminhamento, relação de documentos, relatórios funcionais, normas, diretrizes, instruções, regulamentos, documentos técnico-correcionais, doutrinas fundacionais e texto constitucional. Os relatórios descrevem intervenções em praças, mercados, ouvidorias, bibliotecas, escolas, capelas e espaços culturais, acompanhando a aplicação de procedimentos de contenção, manutenção, classificação e registro. A baixa participação civil, a permanência de serviços subutilizados e os deslocamentos de função tornam visível um sistema que mede a regularidade mesmo quando o sentido de suas práticas se esvazia. Entre as ocorrências, a formação de Selados sem posto disponível e a circulação de vinte e duas figuras simbólicas sem autoria identificada expõem os limites do enquadramento documental. As normas posteriores sistematizam ausência de reivindicação, contenção ordinária, classificação provisória e ruído interpretativo. Os textos doutrinais elaboram categorias como eco, forma, medida, vazio e permanência, articulando linguagem, obediência e reprodução institucional. A Constituição da Cidadela encerra o conjunto ao formalizar a organização do Estado, suas competências e seus direitos. Pela repetição de códigos, cabeçalhos, carimbos e fórmulas, a prosa documental constrói a própria voz da instituição e permite observar a distância entre experiência humana, registro e poder.",
+  "keywords": [
+    "cidadela",
+    "silêncio",
+    "codex",
+    "sistemas",
+    "instituição",
+    "burocracia",
+    "arquivo",
+    "registro",
+    "memorando",
+    "relatório",
+    "norma",
+    "diretriz",
+    "instrução",
+    "regulamento",
+    "doutrina",
+    "constituição",
+    "selados",
+    "contenção",
+    "obediência",
+    "controle",
+    "classificação",
+    "permanência",
+    "ausência",
+    "reivindicação",
+    "ruído",
+    "interpretação",
+    "documento",
+    "poder",
+    "vigilância",
+    "linguagem"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Existência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Permanência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ausência"
+    },
+    {
+      "@type": "Thing",
+      "name": "Presença"
+    },
+    {
+      "@type": "Thing",
+      "name": "Finitude"
+    },
+    {
+      "@type": "Thing",
+      "name": "Identidade"
+    },
+    {
+      "@type": "Thing",
+      "name": "Resto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vestígio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Memória"
+    },
+    {
+      "@type": "Thing",
+      "name": "Tempo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Repetição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Esquecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Duração"
+    },
+    {
+      "@type": "Thing",
+      "name": "Corpo"
+    },
+    {
+      "@type": "Thing",
+      "name": "Matéria"
+    },
+    {
+      "@type": "Thing",
+      "name": "Objeto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Gesto"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inscrição"
+    },
+    {
+      "@type": "Thing",
+      "name": "Superfície"
+    },
+    {
+      "@type": "Thing",
+      "name": "Palavra"
+    },
+    {
+      "@type": "Thing",
+      "name": "Linguagem"
+    },
+    {
+      "@type": "Thing",
+      "name": "Silêncio"
+    },
+    {
+      "@type": "Thing",
+      "name": "Voz"
+    },
+    {
+      "@type": "Thing",
+      "name": "Escrita"
+    },
+    {
+      "@type": "Thing",
+      "name": "Perda"
+    },
+    {
+      "@type": "Thing",
+      "name": "Conhecimento"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ontologia"
+    },
+    {
+      "@type": "Thing",
+      "name": "Fragmentação"
+    },
+    {
+      "@type": "Thing",
+      "name": "Recorrência"
+    }
+  ],
+  "sameAs": "https://archive.org/details/48.-silencio-alto-cidadela-compressed",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arsverbi.com.br/assets/books/48.Silencio_Alto_Cidadela.pdf",
+    "sha256": "f7fc2fb4b372131b062ca7dff0671b49a56f866c089cf372e18e4663901bda3c"
+  }
+}
