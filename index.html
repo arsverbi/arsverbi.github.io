@@ -35,6 +35,24 @@ footer{margin:1.75rem 0;text-align:right}
  .links a,nav a{padding:.3rem 0}
  .links{max-width:100%}
 }
+[hidden]{display:none!important}
+#reader{max-width:42rem;margin:1.5rem auto 0;overflow-wrap:anywhere;outline:none}
+#reader>a,.kind,.actions,details,dt{font: .94rem/1.55 system-ui,sans-serif}
+.kind{margin-top:2.3rem;text-transform:uppercase;letter-spacing:.14em;color:#cfc4b7;font-size:.78rem}
+#reader h1{font-size:clamp(2.1rem,5vw,3.5rem);margin:.28em 0 .35em;text-wrap:balance}
+.byline{font-size:1.15rem}
+.actions{display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;margin:1.45rem 0}
+.actions a{border-bottom:1px solid var(--gold);padding:.2rem 0}
+dl{display:grid;grid-template-columns:fit-content(35%) 1fr;align-items:baseline;gap:.3rem 1.25rem;padding:1.1rem 0;margin:1.5rem 0;border-block:1px solid var(--line)}
+dt{color:#bfb6aa}
+dd{margin:0;font-size:1.1rem}
+article p{line-height:1.65;margin:1em 0}
+article h2{display:block;color:var(--gold);margin:1.5rem 0 .25rem;font-size:1.35rem}
+article h2+p{margin-top:0}
+details{border-top:1px solid var(--line);padding:1rem 0;margin-top:2rem}
+summary{cursor:pointer;color:var(--gold);margin-bottom:.75rem}
+details p{margin-bottom:0;color:#bfb6aa}
+@media(max-width:30rem){dl{grid-template-columns:1fr;gap:0}dd+dt{margin-top:.65rem}}
 </style>
 </head>
 <body>
@@ -79,6 +97,115 @@ footer{margin:1.75rem 0;text-align:right}
 <h2>Catálogo bibliográfico <span>{{ total }} {% if total == 1 %}obra{% else %}obras{% endif %}</span></h2>
 <ul>{{ rows }}</ul>
 </main>
+<main id="reader" hidden tabindex="-1"></main>
+<script>
+(() => {
+ const list=document.querySelector('main'), reader=document.querySelector('#reader');
+ const initial=document.title, records=new Map();
+ const make=(tag,text='')=>{const el=document.createElement(tag);el.textContent=text;return el};
+ const link=(text,url)=>{
+   const a=make('a',text);
+   if(typeof url==='string' && /^(https:\/\/|#|\/catalog\/)/.test(url)) a.href=url;
+   return a;
+ };
+ for(const a of document.querySelectorAll('a[href^="/catalog/"][href$=".jsonld"]')){
+   const key='#ficha/'+a.pathname.split('/').pop().slice(0,-7);
+   records.set(key,{path:a.pathname,anchor:a});
+   a.href=key;
+ }
+ const language=code=>({pt:'Português',es:'Espanhol',en:'Inglês'}[code?.slice(0,2)]||code);
+ const names=v=>Array.isArray(v)?v.map(x=>x.name||x).join(' · '):v?.name||v;
+ let last,request;
+ function show(data,path){
+   const type=data['@type'], book=type==='Book', author=type==='Person';
+   if(!data.name||(!book&&!author&&type!=='Organization'))throw Error();
+   document.title=data.name+' | Catálogo bibliográfico';
+   const article=make('article'), meta=make('dl'), actions=make('div');
+   actions.className='actions';
+   const add=(key,value)=>{
+     if(!value)return;
+     const dd=make('dd'); dd.append(value instanceof Node?value:String(names(value)));
+     meta.append(make('dt',key),dd);
+   };
+   const paragraphs=text=>{
+     for(const p of (text||'').split(/\n+/))if(p.trim())article.append(make('p',p));
+   };
+   const label=make('div',book?'Ficha bibliográfica':author?'Autor':'Editora');
+   label.className='kind';
+   article.append(label,make('h1',data.name));
+   if(book){
+     const line=make('div');line.className='byline';
+     line.append(link(data.author.name,'#ficha/autor'),' · ',link(data.publisher.name,'#ficha/editora'));
+     article.append(line);
+     actions.append(link('Ler em PDF',data.encoding.contentUrl),link('Internet Archive',data.sameAs));
+     article.append(actions);
+     add('ISBN',data.isbn);add('Ano',data.datePublished);add('Gênero',data.genre);
+     add('Idioma',language(data.inLanguage));add('Páginas',data.numberOfPages);
+     add('Formato',data.encoding.encodingFormat==='application/pdf'?'Livro digital (PDF)':data.encoding.encodingFormat);
+     article.append(meta);
+     const desc=make('section');desc.lang=data.inLanguage||'pt-BR';
+     for(const p of data.description.split(/\n+/))if(p.trim())desc.append(make('p',p));
+     article.append(desc);
+     addTopics('Temas',data.about);addTopics('Palavras-chave',data.keywords);
+   }else{
+     paragraphs(data.description);
+     if(author){
+       add('ISNI',link(data.identifier.value.match(/.{1,4}/g).join(' '),data.identifier.url));
+       add('Ocupações',data.hasOccupation);add('Idiomas',data.knowsLanguage.map(language));
+       add('Formação',data.alumniOf);add('Vínculo institucional',data.affiliation);
+       add('Distinções',data.award);
+       for(const url of data.sameAs) actions.append(link(new URL(url).hostname.replace(/^www\./,''),url));
+     }else{
+       add('Fundador',link(data.founder.name,'#ficha/autor'));
+       actions.append(link('Acervo oficial',data.url));
+     }
+     article.append(meta);
+     addTopics('Áreas de atuação',data.knowsAbout);
+     if(data.publishingPrinciples){
+       article.append(make('h2',data.publishingPrinciples.name));
+       paragraphs(data.publishingPrinciples.text);
+     }
+     article.append(actions);
+   }
+   function addTopics(title,values){
+     if(values?.length)article.append(make('h2',title),make('p',names(values)));
+   }
+   const details=make('details');
+   details.append(make('summary','Dados técnicos'),link('JSON-LD',path),' · ',link('Registro original',data['@id']));
+   if(data.encoding?.sha256)details.append(make('p','SHA-256'),make('code',data.encoding.sha256));
+   article.append(details);
+   return article;
+ }
+ async function route(){
+   request?.abort();
+   const rec=records.get(location.hash);
+   if(!rec){
+     reader.hidden=true;list.hidden=false;document.title=initial;
+     if(last){last.focus({preventScroll:true});last.scrollIntoView({block:'center'});last=null}
+     return;
+   }
+   if(!last)last=rec.anchor;
+   list.hidden=true;reader.hidden=false;
+   const status=make('p','Carregando ficha…');status.setAttribute('role','status');
+   reader.replaceChildren(link('← Catálogo bibliográfico','#catalogo'),status);
+   reader.focus({preventScroll:true});window.scrollTo(0,0);
+   request=new AbortController();
+   const signal=request.signal;
+   try{
+     const response=await fetch(rec.path,{signal});
+     if(!response.ok)throw Error();
+     const data=await response.json();
+     if(!signal.aborted)status.replaceWith(show(data,rec.path));
+   }catch{
+     if(signal.aborted)return;
+     status.textContent='Não foi possível carregar a ficha. ';
+     status.append(link('Consultar o arquivo JSON-LD',rec.path));
+   }
+ }
+ window.addEventListener('hashchange',route);
+ route();
+})();
+</script>
 <footer><a href="/sitemap.xml">Mapa do site</a></footer>
 </body>
 </html>
