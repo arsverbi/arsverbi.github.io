@@ -1,0 +1,84 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo bibliográfico de Augusto La Fere | Ars Verbi Editora</title>
+<meta name="description" content="Consulte as fichas bibliográficas dos livros de Augusto La Fere, leia os PDFs da Ars Verbi ou acesse os exemplares no Internet Archive.">
+<style>
+:root{color-scheme:dark;--gold:#deb677;--paper:#f2eadf;--line:#383432}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:clamp(1.2rem,5vw,4.5rem) 5vw;max-width:66rem;background:#0e0e12;color:var(--paper);font:1.2rem/1.45 'EB Garamond',Georgia,serif}
+a{color:var(--gold);text-decoration:none;text-underline-offset:.22em}
+a:hover,a:focus-visible{color:white;text-decoration:underline}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+nav,.links,footer,h2 span{font: .93rem/1.5 system-ui,sans-serif}
+header,nav,li,.links,h2{display:flex;align-items:baseline;justify-content:space-between;gap:1rem}
+header,nav{flex-wrap:wrap}
+header{padding-bottom:1rem;border-bottom:1px solid var(--gold)}
+.brand{letter-spacing:.035em;font-size:1.38rem}
+h1{font-size:clamp(2.3rem,6vw,4.25rem);font-weight:400;line-height:1.1;margin:.8em 0 .2em;letter-spacing:-.025em}
+h2{margin:0 0 1.2rem;color:#cfc4b7;font-weight:400;font-size:1.28rem}
+h2 span{white-space:nowrap}
+ul{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+li{padding:.85rem 0;border-bottom:1px solid var(--line)}
+.title{overflow-wrap:anywhere}
+.links{flex:none;gap:1.3rem}
+footer{margin:1.75rem 0;text-align:right}
+@media(max-width:44rem){
+ header,li{flex-direction:column;gap:.35rem}
+ nav,.links{gap:1.15rem;flex-wrap:wrap}
+ h2{font-size:1.1rem;flex-wrap:wrap;gap:.3rem}
+ .links a,nav a{padding:.3rem 0}
+ .links{max-width:100%}
+}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="https://arsverbi.com.br/">Ars Verbi Editora</a>
+<nav aria-label="Identificação bibliográfica">
+<a href="/catalog/autor.jsonld">Autor</a>
+<a href="/catalog/editora.jsonld">Editora</a>
+<a href="https://isni.org/isni/0000000530552890">ISNI</a>
+</nav>
+</header>
+<main>
+<h1>Augusto La Fere</h1>
+{% assign files = site.static_files | sort: 'basename' %}
+{% assign total = 0 %}
+{% capture rows %}
+{% for item in files %}
+{% if item.extname == '.jsonld' and item.path contains '/catalog/' %}
+{% unless item.name == 'autor.jsonld' or item.name == 'editora.jsonld' %}
+{% assign path = item.path | remove_first: '/' %}
+{% capture record %}{% include_relative {{ path }} %}{% endcapture %}
+{% assign names = record | split: '"name"' %}
+{% assign words = names[1] | split: '"' %}
+{% assign title = words[1] | default: item.basename %}
+{% assign pdf_parts = record | split: '"contentUrl"' | last | split: '"' %}
+{% assign archive_parts = record | split: '"sameAs"' | last | split: '"' %}
+{% assign pdf = pdf_parts[1] %}
+{% assign archive = archive_parts[1] %}
+{% assign total = total | plus: 1 %}
+<li>
+<span class="title">{{ title | escape }}</span>
+<span class="links">
+<a href="{{ item.path | escape }}" aria-label="Ficha bibliográfica de {{ title | escape }}">Ficha</a>
+{% if pdf contains 'https://arsverbi.com.br/assets/books/' %}<a href="{{ pdf | escape }}" aria-label="PDF de {{ title | escape }}">PDF</a>{% endif %}
+{% if archive contains 'https://archive.org/details/' %}<a href="{{ archive | escape }}" aria-label="Internet Archive, {{ title | escape }}">Internet Archive</a>{% endif %}
+</span>
+</li>
+{% endunless %}
+{% endif %}
+{% endfor %}
+{% endcapture %}
+<h2>Catálogo bibliográfico <span>{{ total }} {% if total == 1 %}obra{% else %}obras{% endif %}</span></h2>
+<ul>{{ rows }}</ul>
+</main>
+<footer><a href="/sitemap.xml">Mapa do site</a></footer>
+</body>
+</html>

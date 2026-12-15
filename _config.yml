@@ -1,0 +1,5 @@
+title: Ars Verbi Editora
+url: https://arsverbi.github.io
+baseurl: ""
+exclude:
+  - README.md

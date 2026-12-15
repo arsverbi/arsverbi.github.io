@@ -1,0 +1,10 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://arsverbi.github.io/</loc></url>
+{% for item in site.static_files %}{% if item.extname == '.jsonld' and item.path contains '/catalog/' %}
+  <url><loc>https://arsverbi.github.io{{ item.path | escape }}</loc></url>
+{% endif %}{% endfor %}
+</urlset>
