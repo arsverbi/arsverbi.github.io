@@ -85,9 +85,6 @@ li{padding:9px 0;gap:10px;border-bottom:1px solid rgba(156,151,141,.18)}
 #up{position:fixed;right:16px;bottom:62px;background:#282827eb;color:var(--av-text-dim);width:36px;height:36px;border:1px solid #57534d;border-radius:50%;display:grid;place-items:center}
 #up:hover{color:var(--gold)}
 #reader{overflow-wrap:anywhere;outline:none}
-#reader>a,.kind,.actions,details,dt{font-size:1.08rem}
-.kind{margin-top:1.6rem;font-variant:small-caps;letter-spacing:.08em;color:var(--av-text-dim)}
-#reader h1{font-size:clamp(1.95rem,5vw,2.5rem);margin:.75em 0 .35em;text-wrap:balance}
 @media(max-width:760px){
  .topline{gap:10px}.tools{gap:8px}.av-generos-filtros{gap:2px;padding-right:7px}
  .av-genero-filtro{width:34px;height:34px;padding:6px}
@@ -111,20 +108,54 @@ li{padding:9px 0;gap:10px;border-bottom:1px solid rgba(156,151,141,.18)}
  li{gap:5px;padding:8px 0}
 }
 @media(max-width:360px){.grid .links a:after{display:none}.grid .links a{width:34px}}
-.subtitle{font-size:1.27rem;font-style:italic;margin-bottom:.55rem}
-.byline{font-size:1.15rem}
-.actions{display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;margin:1.45rem 0}
-.actions a{border-bottom:1px solid var(--gold);padding:.2rem 0}
-dl{display:grid;grid-template-columns:fit-content(35%) 1fr;align-items:baseline;gap:.3rem 1.25rem;padding:1.1rem 0;margin:1.5rem 0;border-block:1px solid var(--line)}
-dt{color:#bfb6aa}
-dd{margin:0;font-size:1.15rem}
-article p{line-height:1.65;margin:1em 0}
-article h2{display:block;color:var(--gold);margin:1.5rem 0 .25rem;font-size:1.35rem}
-article h2+p{margin-top:0}
-details{border-top:1px solid var(--line);padding:1rem 0;margin-top:2rem}
-summary{cursor:pointer;color:var(--gold);margin-bottom:.75rem}
-details p{margin-bottom:0;color:#bfb6aa}
-@media(max-width:30rem){dl{grid-template-columns:1fr;gap:0}dd+dt{margin-top:.65rem}}
+#reader{max-width:746px}
+#reader>a{font-size:1.08rem;color:var(--av-text-dim)}
+#reader>a:hover{color:var(--gold)}
+#reader article{
+  --inset:clamp(1.2rem,4vw,2.65rem);
+  margin-top:1rem;padding:1.9rem var(--inset) 0;
+  background:var(--av-surface);
+  border:1px solid #39342d;border-top:2px solid var(--gold);
+  border-radius:4px;box-shadow:0 10px 35px #0002
+}
+.kind,dt{color:#b7afa1;font-size:.98rem;letter-spacing:.065em;font-variant:small-caps;line-height:1.3}
+#reader h1{font-size:clamp(1.9rem,5vw,2.5rem);line-height:1.1;letter-spacing:0;margin:0;text-wrap:balance}
+.kind{margin-bottom:.5rem}
+.subtitle{font-size:1.26rem;line-height:1.3;margin-top:.35rem;font-style:italic}
+.byline{font-size:1.22rem;margin-top:.35rem}
+.byline a{color:var(--av-text)}
+article dl{margin:1.2rem 0;padding:1rem 0;border-block:1px solid #373335;display:grid;gap:.85rem 1.1rem}
+article dd{margin:.18rem 0 0;font-size:1.17rem;line-height:1.3;font-variant-numeric:lining-nums tabular-nums}
+.edition{grid-template-columns:1.85fr .75fr 1fr 1.15fr auto}
+.edition div:first-child dd{letter-spacing:.02em}
+article p{font-size:1.18rem;line-height:1.55;margin:1em 0;text-wrap:pretty}
+article section p{margin:.6rem 0}
+.more{border:0;background:none;color:var(--gold);padding:.2rem 0;font-size:1.06rem}
+.more:hover{text-decoration:underline;text-underline-offset:4px}
+.actions{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;align-items:center;margin:1.1rem 0 1.3rem}
+.actions a{display:inline-flex;align-items:center;gap:.5rem;border-bottom:1px solid #8d6833;font-size:1.13rem;padding:.2rem 0}
+.actions a:hover{text-decoration:none;border-color:var(--gold)}
+article details{border-top:1px solid #373335;font-size:1.06rem}
+article details:last-child{margin-bottom:.3rem}
+article summary{display:flex;justify-content:space-between;align-items:center;list-style:none;padding:.7rem 0;cursor:pointer;color:#c1b9ab}
+article summary::-webkit-details-marker{display:none}
+article summary::after{content:'+';font:1.05rem system-ui;color:var(--gold)}
+article details[open] summary::after{content:'−'}
+article summary:hover{color:var(--gold);text-decoration:none}
+article details[open]{padding-bottom:1rem}
+article h2{color:var(--gold);font-size:1.13rem;line-height:1.35;margin:.8rem 0 .25rem}
+article details p{font-size:1.08rem;margin:.3rem 0}
+article code{font-size:.85rem}
+@media(max-width:660px){
+ #reader article{padding-top:1.35rem;margin-top:.7rem}
+ .edition{grid-template-columns:1fr 1fr}
+ .edition div:first-child{grid-column:1/-1}
+ article dd{font-size:1.1rem}
+ article p{font-size:1.12rem}
+ .actions{gap:.5rem 1.15rem}
+ .actions a{font-size:1.06rem}
+}
+@media(max-width:370px){.actions a svg{display:none}.actions{gap:.7rem}}
 </style>
 </head>
 <body>
@@ -316,11 +347,15 @@ details p{margin-bottom:0;color:#bfb6aa}
    const add=(key,value)=>{
      if(!value)return;
      const dd=make('dd'); dd.append(value instanceof Node?value:String(names(value)));
-     meta.append(make('dt',key),dd);
+     const field=make('div');
+     field.append(make('dt',key),dd);
+     meta.append(field);
    };
    const paragraphs=text=>{
      for(const p of (text||'').split(/\n+/))if(p.trim())article.append(make('p',p));
    };
+   const topics=make('details');
+   topics.append(make('summary',book?'Temas e palavras-chave':'Áreas de atuação'));
    const label=make('div',book?'Ficha bibliográfica':author?'Autor':'Editora');
    label.className='kind';
    if(!book)article.append(label);
@@ -332,7 +367,11 @@ details p{margin-bottom:0;color:#bfb6aa}
      const reading=anchor.parentElement.querySelector('[data-reading]');
      if(reading)actions.append(link('Ler em PDF',reading.href));
      actions.append(link('Internet Archive',data.sameAs));
-     article.append(actions);
+     meta.className='edition';
+     for(const [i,a] of [...actions.children].entries()){
+       const icon=anchor.parentElement.querySelector(i===0?'[data-reading] svg':'a:last-child svg');
+       if(icon)a.prepend(icon.cloneNode(true));
+     }
      add('ISBN',data.isbn);add('Ano',data.datePublished);add('Gênero',data.genre);
      add('Idioma',language(data.inLanguage));add('Páginas',data.numberOfPages);
      if(data.encoding.encodingFormat!=='application/pdf')add('Formato',data.encoding.encodingFormat);
@@ -354,7 +393,7 @@ details p{margin-bottom:0;color:#bfb6aa}
          if(rest.startsWith(phrase))rest=rest.slice(phrase.length);
        }
        rest=rest.trimStart();
-       if(/^(é |es |is |reúne |compõe |articula |desenvolve |encerra |integra |inaugura )/i.test(rest)){
+       if(/^(apresenta |é |es |is |reúne |compõe |articula |desenvolve |encerra |integra |inaugura )/i.test(rest)){
          if(subtitle){
            const sub=make('div',subtitle);
            sub.className='subtitle';
@@ -369,6 +408,26 @@ details p{margin-bottom:0;color:#bfb6aa}
      }
      for(const p of description.split(/\n+/))if(p.trim())desc.append(make('p',p));
      article.append(desc);
+     const brief=description.match(/^([\s\S]{40,290}[.!?])(?=\s)/u)?.[1];
+     if(brief && description.length>brief.length+100){
+       const full=[...desc.children];
+       const preview=make('p',brief);
+       const more=make('button','Descrição completa');
+       more.className='more';
+       desc.id='descricao';
+       more.setAttribute('aria-controls',desc.id);
+       more.setAttribute('aria-expanded','false');
+       desc.replaceChildren(preview);
+       more.onclick=()=>{
+         const expand=more.getAttribute('aria-expanded')==='false';
+         more.setAttribute('aria-expanded',String(expand));
+         desc.replaceChildren(...(expand?full:[preview]));
+         more.textContent=expand?'Recolher descrição':'Descrição completa';
+         if(!expand)desc.scrollIntoView({block:'center'});
+       };
+       article.append(more);
+     }
+     article.append(actions);
      const normalize=text=>String(text).trim().normalize('NFC').toLocaleLowerCase('pt-BR');
      const seen=new Set([normalize(data.name),normalize(data.genre)]);
      const unique=items=>(items||[]).filter(item=>{
@@ -399,8 +458,11 @@ details p{margin-bottom:0;color:#bfb6aa}
      if(actions.childElementCount)article.append(actions);
    }
    function addTopics(title,values){
-     if(values?.length)article.append(make('h2',title),make('p',names(values)));
+     if(!values?.length)return;
+     if(book)topics.append(make('h2',title));
+     topics.append(make('p',names(values)));
    }
+   if(topics.childElementCount>1)article.append(topics);
    const details=make('details');
    details.append(make('summary','Dados técnicos'),link('JSON-LD',path),' · ',link('Registro original',data['@id']));
    if(data.encoding?.sha256)details.append(make('p','SHA-256'),make('code',data.encoding.sha256));
