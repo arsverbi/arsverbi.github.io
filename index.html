@@ -29,7 +29,7 @@ li{padding:.85rem 0;border-bottom:1px solid var(--line)}
 .links{flex:none;gap:1.3rem}
 footer{margin:1.75rem 0;text-align:right}
 @media(max-width:44rem){
- header,li{flex-direction:column;gap:.35rem}
+ header{align-items:center;gap:.35rem}li{flex-direction:column;gap:.35rem}
  nav,.links{gap:1.15rem;flex-wrap:wrap}
  h2{font-size:1.1rem;flex-wrap:wrap;gap:.3rem}
  .links a,nav a{padding:.3rem 0}
@@ -40,6 +40,7 @@ footer{margin:1.75rem 0;text-align:right}
 #reader>a,.kind,.actions,details,dt{font: .94rem/1.55 system-ui,sans-serif}
 .kind{margin-top:2.3rem;text-transform:uppercase;letter-spacing:.14em;color:#cfc4b7;font-size:.78rem}
 #reader h1{font-size:clamp(2.1rem,5vw,3.5rem);margin:.28em 0 .35em;text-wrap:balance}
+.subtitle{font-size:1.27rem;font-style:italic;margin-bottom:.55rem}
 .byline{font-size:1.15rem}
 .actions{display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;margin:1.45rem 0}
 .actions a{border-bottom:1px solid var(--gold);padding:.2rem 0}
@@ -86,7 +87,7 @@ details p{margin-bottom:0;color:#bfb6aa}
 <span class="title">{{ title | escape }}</span>
 <span class="links">
 <a href="{{ item.path | escape }}" aria-label="Ficha bibliográfica de {{ title | escape }}">Ficha</a>
-{% if pdf contains 'https://arsverbi.com.br/assets/books/' %}<a href="{{ pdf | escape }}" aria-label="PDF de {{ title | escape }}">PDF</a>{% endif %}
+{% if pdf contains 'https://arsverbi.com.br/assets/books/' %}<a data-reading href="https://arsverbi.com.br/app/registro.php?acao=LEITURA&amp;file={{ pdf | remove_first: 'https://arsverbi.com.br/' | url_encode | replace: '+', '%20' }}" aria-label="PDF de {{ title | escape }}">PDF</a>{% endif %}
 {% if archive contains 'https://archive.org/details/' %}<a href="{{ archive | escape }}" aria-label="Internet Archive, {{ title | escape }}">Internet Archive</a>{% endif %}
 </span>
 </li>
@@ -114,9 +115,9 @@ details p{margin-bottom:0;color:#bfb6aa}
    a.href=key;
  }
  const language=code=>({pt:'Português',es:'Espanhol',en:'Inglês'}[code?.slice(0,2)]||code);
- const names=v=>Array.isArray(v)?v.map(x=>x.name||x).join(' · '):v?.name||v;
+ const names=v=>Array.isArray(v)?v.map(x=>x.name||x.alumniOf?.name||x).join(' · '):v?.name||v;
  let last,request;
- function show(data,path){
+ function show(data,path,anchor){
    const type=data['@type'], book=type==='Book', author=type==='Person';
    if(!data.name||(!book&&!author&&type!=='Organization'))throw Error();
    document.title=data.name+' | Catálogo bibliográfico';
@@ -135,29 +136,68 @@ details p{margin-bottom:0;color:#bfb6aa}
    article.append(label,make('h1',data.name));
    if(book){
      const line=make('div');line.className='byline';
-     line.append(link(data.author.name,'#ficha/autor'),' · ',link(data.publisher.name,'#ficha/editora'));
+     line.append(link(data.author.name,'#ficha/autor'));
      article.append(line);
-     actions.append(link('Ler em PDF',data.encoding.contentUrl),link('Internet Archive',data.sameAs));
+     const reading=anchor.parentElement.querySelector('[data-reading]');
+     if(reading)actions.append(link('Ler em PDF',reading.href));
+     actions.append(link('Internet Archive',data.sameAs));
      article.append(actions);
      add('ISBN',data.isbn);add('Ano',data.datePublished);add('Gênero',data.genre);
      add('Idioma',language(data.inLanguage));add('Páginas',data.numberOfPages);
-     add('Formato',data.encoding.encodingFormat==='application/pdf'?'Livro digital (PDF)':data.encoding.encodingFormat);
+     if(data.encoding.encodingFormat!=='application/pdf')add('Formato',data.encoding.encodingFormat);
      article.append(meta);
      const desc=make('section');desc.lang=data.inLanguage||'pt-BR';
-     for(const p of data.description.split(/\n+/))if(p.trim())desc.append(make('p',p));
+     let description=data.description;
+     if(description.startsWith(data.name)){
+       let rest=description.slice(data.name.length);
+       const credit=', de '+data.author.name+',';
+       const marker=rest.indexOf(credit);
+       let subtitle='';
+       if(marker>0 && /^(: | [–-] )/.test(rest)){
+         subtitle=rest.slice(0,marker).replace(/^(: | [–-] )/,'');
+         rest=rest.slice(marker);
+       }
+       const year=' ('+data.datePublished+')';
+       if(rest.startsWith(year))rest=rest.slice(year.length);
+       for(const phrase of [credit,', by '+data.author.name+',']){
+         if(rest.startsWith(phrase))rest=rest.slice(phrase.length);
+       }
+       rest=rest.trimStart();
+       if(/^(é |es |is |reúne |compõe |articula |desenvolve |encerra |integra |inaugura )/i.test(rest)){
+         if(subtitle){
+           const sub=make('div',subtitle);
+           sub.className='subtitle';
+           line.before(sub);
+         }
+         if(rest.startsWith('é um diário poético de '+data.author.name+',')){
+           rest=rest.replace(' de '+data.author.name+',',',');
+         }
+         description=data.inLanguage.startsWith('en')?'The book '+rest:
+           rest[0].toLocaleUpperCase(data.inLanguage)+rest.slice(1);
+       }
+     }
+     for(const p of description.split(/\n+/))if(p.trim())desc.append(make('p',p));
      article.append(desc);
-     addTopics('Temas',data.about);addTopics('Palavras-chave',data.keywords);
+     const normalize=text=>String(text).trim().normalize('NFC').toLocaleLowerCase('pt-BR');
+     const seen=new Set([normalize(data.name),normalize(data.genre)]);
+     const unique=items=>(items||[]).filter(item=>{
+       const key=normalize(item.name||item);
+       if(!key||seen.has(key))return false;
+       seen.add(key);
+       return true;
+     });
+     addTopics('Temas',unique(data.about));
+     addTopics('Palavras-chave',unique(data.keywords));
    }else{
      paragraphs(data.description);
      if(author){
        add('ISNI',link(data.identifier.value.match(/.{1,4}/g).join(' '),data.identifier.url));
-       add('Ocupações',data.hasOccupation);add('Idiomas',data.knowsLanguage.map(language));
-       add('Formação',data.alumniOf);add('Vínculo institucional',data.affiliation);
+       add('Instituições de ensino',data.alumniOf);
        add('Distinções',data.award);
        for(const url of data.sameAs) actions.append(link(new URL(url).hostname.replace(/^www\./,''),url));
      }else{
        add('Fundador',link(data.founder.name,'#ficha/autor'));
-       actions.append(link('Acervo oficial',data.url));
+
      }
      article.append(meta);
      addTopics('Áreas de atuação',data.knowsAbout);
@@ -165,7 +205,7 @@ details p{margin-bottom:0;color:#bfb6aa}
        article.append(make('h2',data.publishingPrinciples.name));
        paragraphs(data.publishingPrinciples.text);
      }
-     article.append(actions);
+     if(actions.childElementCount)article.append(actions);
    }
    function addTopics(title,values){
      if(values?.length)article.append(make('h2',title),make('p',names(values)));
@@ -179,6 +219,10 @@ details p{margin-bottom:0;color:#bfb6aa}
  async function route(){
    request?.abort();
    const rec=records.get(location.hash);
+   const navLinks=document.querySelectorAll('header nav a');
+   const brand=document.querySelector('.brand');
+   brand.href='https://arsverbi.com.br/';
+   for(const a of navLinks)a.hidden=false;
    if(!rec){
      reader.hidden=true;list.hidden=false;document.title=initial;
      if(last){last.focus({preventScroll:true});last.scrollIntoView({block:'center'});last=null}
@@ -187,7 +231,7 @@ details p{margin-bottom:0;color:#bfb6aa}
    if(!last)last=rec.anchor;
    list.hidden=true;reader.hidden=false;
    const status=make('p','Carregando ficha…');status.setAttribute('role','status');
-   reader.replaceChildren(link('← Catálogo bibliográfico','#catalogo'),status);
+   reader.replaceChildren(link('← Catálogo','#catalogo'),status);
    reader.focus({preventScroll:true});window.scrollTo(0,0);
    request=new AbortController();
    const signal=request.signal;
@@ -195,7 +239,15 @@ details p{margin-bottom:0;color:#bfb6aa}
      const response=await fetch(rec.path,{signal});
      if(!response.ok)throw Error();
      const data=await response.json();
-     if(!signal.aborted)status.replaceWith(show(data,rec.path));
+     if(signal.aborted)return;
+     const content=show(data,rec.path,rec.anchor);
+     const destinations=new Set([...content.querySelectorAll('a')].map(a=>a.href));
+     if(data['@type']==='Book'){
+       brand.href='#ficha/editora';
+       destinations.add(brand.href);
+     }
+     for(const a of navLinks)a.hidden=a.hash===location.hash||destinations.has(a.href);
+     status.replaceWith(content);
    }catch{
      if(signal.aborted)return;
      status.textContent='Não foi possível carregar a ficha. ';
